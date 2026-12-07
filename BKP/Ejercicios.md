@@ -38,6 +38,121 @@ Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 
 
+Clase GOAT 07/12/2026
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 2 rondas todo 30 segundos
+ - 90/90 rotacion de cadera con banda pie izquierdo
+ - 90/90 rotacion de cadera con banda pie derecho
+ - abierto de piernas, me siento sobre un talon
+ 
+Activacion 3 rondas todo 30 segundos
+ - me pongo de punta de pie con pesa de 12.5 kg
+ - estocada con pesa de 12.5 siempre con pie derecho
+ - estocada con pesa de 12.5 siempre con pie izquierdo
+ - good morning y sentadilla con pesa de 12.5
+ 
+Fuerza 6 rondas cada 1.5 mintuos
+ - sentadilla back, 3 repeticiones, 90 kg
+ - sentadilla back, 2 repeticiones, 100 kg
+ - sentadilla back, 2 repeticiones, 110 kg
+ - sentadilla back, 1 repeticiones, 110 kg
+ - sentadilla back, 1 repeticiones, 110 kg
+ - sentadilla back, 1 repeticiones, 110 kg
+
+WOD , 2 series de 3 rondas de los 3 ejercicios, con 1.5 minutos de descanso entre la 1er y 2da serie
+ - 15 wall ball 6kg
+ - 20 saltos a la barra
+ - 10 pies a la barra
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
+
+Clase GOAT 21/11/2026
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 2 rondas todo 30 segundos
+ - 90/90 Hip Switch with Lift, video corto https://www.youtube.com/shorts/PaAsDR0jyPQ, video explicativo https://www.youtube.com/watch?v=2HtGlr4wW2s
+ - Cossack Squat
+ - Superband Shoulder Dislocates
+ - Cat-Cow
+
+Activacion mayor cantidad de vueltas en 6 minutos
+ - 20 Tibialis Raise
+ - 20 Calf Raise
+ - 40 Mountain Climbers
+ - 5 Box Jump
+
+Fuerza 4 vueltas cada 2 minutos, todos los ejercicios en ese periodo
+ - 6 Single-Leg Dumbbell Romanian Deadlift, derecho, 15kg
+ - 6 Single-Leg Dumbbell Romanian Deadlift, izquierdo, 15kg
+ - 4 Broad Jump, video corto https://www.youtube.com/shorts/v0yrBWA3eEs, video explicativo https://www.youtube.com/shorts/Fhz-s_Hqo8I
+ 
+WOD 3 vueltas cada ejercicios cada 2 minutos, poner todos los ejercicios para que quien no llegue al numero pueda cambiarlo
+ - 300 m running
+ - 200 m Kettlebell Farmer Carry
+ - 30 m Barbell Lunge 18kg
+ - 20 m Burpee Broad Jump
+ - 300 m running
+ - 200 m Kettlebell Farmer Carry
+ - 30 m Barbell Lunge 18kg
+ - 20 m Burpee Broad Jump
+ - 300 m running
+ - 200 m Kettlebell Farmer Carry
+ - 30 m Barbell Lunge 18kg
+ - 20 m Burpee Broad Jump
+
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
+
+Clase GOAT 18/11/2026
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 5 minutos mayor cantidad de vueltas
+ - 12 Leg Swing izquierda
+ - 12 Leg Swing derecha
+ - 6 Weighted Box Step-Up derecha siempre
+ - 6 Weighted Box Step-Up izquierda siempre
+ - 12 Reverse Lunge with Plate Reach 10kg, video corto https://www.youtube.com/watch?v=NccUBW3UfL0 , video explicativo https://www.youtube.com/watch?v=jLYU8X9sNQw
+
+Activacion 6 minutos mayor cantidad de vueltas, dejar las 3 series para que la persona marque la cantidad que llega, normalmente 2 y poco de vueltas
+ - 15 Barbell Deadlift 20 kg
+ - 12 Snatch High Pull 20 kg
+ - 9 Barbell Power Snatch
+ - 15 Barbell Deadlift 20 kg
+ - 12 Snatch High Pull 20 kg
+ - 9 Barbell Power Snatch
+ - 15 Barbell Deadlift 20 kg
+ - 12 Snatch High Pull 20 kg
+ - 9 Barbell Power Snatch 20 kg
+
+Fuerza
+ - 5 Barbell Power Snatch 30
+ - 3 Barbell Power Snatch 35
+ - 2 Barbell Power Snatch 40
+ - 2 Barbell Power Snatch 40
+ - 1 Barbell Power Snatch 50
+ - 1 Barbell Power Snatch 50
+ 
+WOD en parejas todo en espejo maximo 14 minutos
+ - 80 Plate ground to overhead 10kg, video corto https://www.youtube.com/shorts/9QqsfhED01U, video explicativo https://www.youtube.com/shorts/wkexXjIhnzQ
+ - 60 Partner Sit-Ups 5kg, video corto https://www.youtube.com/shorts/qmPkZeDOZbM, video explicativo https://www.youtube.com/watch?v=XR2efvj-O5M
+ - 40 Hand Release Push up with Overhead Reach video corto https://www.youtube.com/watch?v=Q6CTqssPfr0, video explicativo https://www.youtube.com/watch?v=e4JZHg57NKM
+ - 20 Burpee to Plate video corto https://www.youtube.com/shorts/tG_twudJy9E, video explicativo https://www.youtube.com/shorts/Tb0V-1EDgpg
+
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
 Clase GOAT 11/11/2026
 
 Calentamiento
