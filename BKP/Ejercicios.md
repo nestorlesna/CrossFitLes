@@ -38,6 +38,41 @@ Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 
 
+Clase GOAT 07/12/2026 - OK
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en ejercicios.csv ni en ejercicios_nuevos.csv; [DUDA] = a confirmar)
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 2 rondas todo 30 segundos
+ - 30 seg Banded 90/90 Hip Internal Rotation, pierna izquierda   [NUEVO] sentado en 90/90, banda fijada al rack y tensa alrededor de la rodilla; llevar la rodilla hacia adentro (rotación interna de cadera) contra la tensión de la banda, siempre la misma rodilla
+ - 30 seg Banded 90/90 Hip Internal Rotation, pierna derecha
+ - 30 seg Cossack Squat, "abierto de piernas, me siento sobre un talón"
+
+Activacion 3 rondas todo 30 segundos
+ - 30 seg Kettlebell Calf Raise 12.5 kg   [NUEVO] de pie con la kettlebell, subir a punta de pie y bajar con control ("me pongo de punta de pie")
+ - 30 seg Weighted Lunge 12.5 kg, siempre pierna derecha adelante
+ - 30 seg Weighted Lunge 12.5 kg, siempre pierna izquierda adelante
+ - 30 seg Kettlebell Good Morning to Squat 12.5 kg
+
+Fuerza 6 rondas cada 1.5 minutos (E2MOM, ventana 90 s)
+ - 3 Barbell Back Squat 90 kg
+ - 2 Barbell Back Squat 100 kg
+ - 2 Barbell Back Squat 110 kg
+ - 1 Barbell Back Squat 110 kg
+ - 1 Barbell Back Squat 110 kg
+ - 1 Barbell Back Squat 110 kg
+
+WOD 2 series de 3 rondas, 1.5 minutos de descanso entre series (cargar el circuito una vez: 2 secciones WOD A / WOD B de 3 rondas, o una de 6 rondas con el descanso en coach_notes)
+ - 15 Wall Ball Shot 6 kg
+ - 20 Barbell Lateral Hop   [NUEVO] saltos laterales con los dos pies de un lado al otro de la barra olímpica en el piso (cada cruce = 1 rep); el profesor lo llama "saltos a la barra" (alias: Lateral Bar Hop)
+ - 10 Hanging Toes to Bar
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
+
+
 Clase GOAT 07/12/2026
 
 Calentamiento
