@@ -46,12 +46,12 @@ Calentamiento
 - 6 minutos de calentamiento
 
 Movilidad - 2 rondas todo 30 segundos
- - 30 seg 90/90 Hip Rotation, pie izquierdo adelante, con banda   [DUDA: ¿qué hace la banda? si cambia el ejercicio sería nuevo "Banded 90/90 Hip Rotation"]
- - 30 seg 90/90 Hip Rotation, pie derecho adelante, con banda
+ - 30 seg Banded 90/90 Hip Internal Rotation, pierna izquierda   [NUEVO] sentado en 90/90, banda fijada al rack y tensa alrededor de la rodilla; llevar la rodilla hacia adentro (rotación interna de cadera) contra la tensión de la banda, siempre la misma rodilla
+ - 30 seg Banded 90/90 Hip Internal Rotation, pierna derecha
  - 30 seg Cossack Squat, "abierto de piernas, me siento sobre un talón"
 
 Activacion 3 rondas todo 30 segundos
- - 30 seg Dumbbell Standing Calf Raise 12.5 kg, "me pongo de punta de pie"
+ - 30 seg Kettlebell Calf Raise 12.5 kg   [NUEVO] de pie con la kettlebell, subir a punta de pie y bajar con control ("me pongo de punta de pie")
  - 30 seg Weighted Lunge 12.5 kg, siempre pierna derecha adelante
  - 30 seg Weighted Lunge 12.5 kg, siempre pierna izquierda adelante
  - 30 seg Kettlebell Good Morning to Squat 12.5 kg
