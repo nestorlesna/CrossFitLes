@@ -66,7 +66,7 @@ Fuerza 6 rondas cada 1.5 minutos (E2MOM, ventana 90 s)
 
 WOD 2 series de 3 rondas, 1.5 minutos de descanso entre series (cargar el circuito una vez: 2 secciones WOD A / WOD B de 3 rondas, o una de 6 rondas con el descanso en coach_notes)
  - 15 Wall Ball Shot 6 kg
- - 20 Jumping Pull-Up   [NUEVO] [DUDA: "saltos a la barra", confirmar el movimiento]
+ - 20 Barbell Lateral Hop   [NUEVO] saltos laterales con los dos pies de un lado al otro de la barra olímpica en el piso (cada cruce = 1 rep); el profesor lo llama "saltos a la barra" (alias: Lateral Bar Hop)
  - 10 Hanging Toes to Bar
 
 Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
