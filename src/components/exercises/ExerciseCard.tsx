@@ -95,10 +95,11 @@ export function ExerciseCard({ exercise, tags = [], showVideos = false }: Exerci
           </div>
         </button>
 
-        {/* Videos al costado de los datos: corto y explicativo, mismo tamano.
-            No auto-reproducen. */}
+        {/* Videos: corto y explicativo, mismo tamano. No auto-reproducen.
+            En celular van debajo de los datos (order-last + ancho completo);
+            desde sm van al costado. */}
         {showVideos && (exercise.video_path || exercise.video_long_path) && (
-          <div className="flex flex-wrap gap-2 shrink-0">
+          <div className="flex flex-wrap gap-2 shrink-0 order-last w-full sm:order-none sm:w-auto">
             {exercise.video_path && (
               <div className={`video-thumb ${thumbVertical ? 'video-thumb-vertical' : ''}`}>
                 <VideoEmbed url={exercise.video_path} autoplay={false} orientation={thumbOrientation} />

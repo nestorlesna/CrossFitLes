@@ -1,4 +1,4 @@
-﻿serial;clave;nombre;video_corto;video_largo
+serial;clave;nombre;video_corto;video_largo
 1;running;Running;https://www.youtube.com/shorts/fgxHzg3KtVU;https://www.youtube.com/watch?v=zDi_f_UMKPI
 2;general-stretching;General Stretching;https://www.youtube.com/shorts/hIEwkbTUVrY;https://www.youtube.com/watch?v=42JLrCpb7qE
 3;rowing;Rowing;https://www.youtube.com/shorts/StOEr65CD8w;https://www.youtube.com/watch?v=nEF63sYn7AQ
@@ -23,107 +23,321 @@
 22;burpee-broad-jump;Burpee Broad Jump;https://www.youtube.com/shorts/pvfMzvthV9U;https://www.youtube.com/watch?v=Lp0ED-Lt0pc
 23;wall-ball-shot;Wall Ball Shot;https://www.youtube.com/shorts/m-q8jlR4lhw;
 24;alternating-single-arm-dumbbell-power-snatch;Alternating Single Arm Dumbbell Power Snatch;https://www.youtube.com/shorts/9jHg9G-wvss;
-25;kettlebell-farmer-carry;Kettlebell Farmer Carry;https://www.youtube.com/shorts/G-OWtWukGBk;https://www.youtube.com/watch?v=yOhuajdpUbg
+25;kettlebell-farmer-carry;Kettlebell Farmer Carry;https://www.youtube.com/shorts/G-OWtWukGBk;
 26;burpee-over-the-bar;Burpee Over the Bar;https://www.youtube.com/shorts/9sWYCx2Q4vE;https://www.youtube.com/watch?v=c-7TyTXDabs
 27;cat-cow;Cat-Cow;https://www.youtube.com/shorts/C4K6VDLwO0g;https://www.youtube.com/watch?v=184ScsiviBU
-28;shuttle-run;Shuttle Run;https://www.youtube.com/shorts/sKjlsoE2ETQ;https://www.youtube.com/watch?v=EXqchRL6ok4
-29;yoga-push-up;Yoga Push-Up;https://www.youtube.com/shorts/IhGQBMmrN-Q;https://www.youtube.com/watch?v=bQIk_XIu3cQ
+28;shuttle-run;Shuttle Run;https://www.youtube.com/shorts/sKjlsoE2ETQ;
+29;yoga-push-up;Yoga Push-Up;https://www.youtube.com/shorts/IhGQBMmrN-Q;
 30;scapular-push-up;Scapular Push-Up;https://www.youtube.com/shorts/ePh7xz0Nlos;https://www.youtube.com/watch?v=8aTVRhRq-q0
 31;sled-push-pull;Sled Push & Pull;https://www.youtube.com/shorts/lcDqPkNl6xI;https://www.youtube.com/watch?v=c3oOCioMYuk
 32;russian-twist;Russian Twist;https://www.youtube.com/shorts/U-P0U1SoQRU;https://www.youtube.com/watch?v=SMf_etzcFYY
-33;skierg;SkiErg;https://www.youtube.com/shorts/cM5Hi-Wf0C0;https://www.youtube.com/watch?v=u33JaYJDA04
+33;skierg;SkiErg;https://www.youtube.com/shorts/cM5Hi-Wf0C0;
 34;kettlebell-good-morning;Kettlebell Good Morning;https://www.youtube.com/shorts/Az1dkp67MG0;https://www.youtube.com/watch?v=8OaibaJ6pyQ
-35;squat-thoracic-rotation;Squat Thoracic Rotation;https://www.youtube.com/shorts/nZsFBvDky0M;https://www.youtube.com/watch?v=2tCeGqVlN5E
+35;squat-thoracic-rotation;Squat Thoracic Rotation;https://www.youtube.com/shorts/nZsFBvDky0M;
 36;barbell-power-snatch;Barbell Power Snatch;https://www.youtube.com/shorts/s6pWnnZqyN0;https://www.youtube.com/watch?v=bE-IXyLlXr4
 37;snatch-high-pull;Snatch High Pull;https://www.youtube.com/shorts/nYa9FrGmWe4;https://www.youtube.com/watch?v=1YqbSqiWs8Q
 38;barbell-thruster;Barbell Thruster;https://www.youtube.com/shorts/WT-N7PAKchU;https://www.youtube.com/watch?v=XIvE5ArLT9I
 39;box-jump-over;Box Jump-Over;https://www.youtube.com/shorts/3lSYckZUbRc;https://www.youtube.com/watch?v=nOborecxcS0
-40;weighted-lunge;Weighted Lunge;;https://www.youtube.com/watch?v=l_CC5oTsjSQ
+40;weighted-lunge;Weighted Lunge;https://www.youtube.com/shorts/WYdcdeQV2i4;
+41;kettlebell-swing;Kettlebell Swing;https://www.youtube.com/shorts/mhoS6qXGWs4;https://www.youtube.com/watch?v=a-fVDqSbmc0
 42;push-press-behind-the-neck;Push Press Behind the Neck;https://www.youtube.com/shorts/dVzE2ywXY_c;https://www.youtube.com/watch?v=qV_0AEbhkks
+43;box-jump;Box Jump;https://www.youtube.com/shorts/y9YjG9XZkeg;https://www.youtube.com/watch?v=WrhU452mlbw
 44;jump-rope;Jump Rope;https://www.youtube.com/shorts/jOljlKMb9g4;https://www.youtube.com/watch?v=rMSHizDgr6w
-45;v-up;V-Up;;https://www.youtube.com/watch?v=fJOjpza8GLg
+45;v-up;V-Up;https://www.youtube.com/shorts/hTh1C1fFyT8;https://www.youtube.com/watch?v=fJOjpza8GLg
+46;cuban-press;Cuban Press;https://www.youtube.com/shorts/2FcvlSbEew0;https://www.youtube.com/watch?v=ESFKCKLftIw
+47;sled-push;Sled Push;https://www.youtube.com/shorts/UwnfdWU9Usg;https://www.youtube.com/watch?v=CVlaikiAHjw
 48;wall-lat-stretch;Wall Lat Stretch;https://www.youtube.com/shorts/jilYOSZPIek;https://www.youtube.com/watch?v=P9NXcWuJ8pw
-49;wall-shoulder-stretch;Wall Shoulder Stretch;;https://www.youtube.com/watch?v=ZsrI7ayIGdE
-52;barbell-hang-power-snatch;Barbell Hang Power Snatch;;https://www.youtube.com/watch?v=ELIMINADO-duplicado(aRTNIC7zuOM)-vale-o5guIJ0BltQ-publico
-55;dumbbell-push-press;Dumbbell Push Press;;https://www.youtube.com/watch?v=qcH0ukuGVuo
-56;farmer-s-carry;Farmer's Carry;;https://www.youtube.com/watch?v=bymkkgRLdFk
-58;partner-wall-ball-sit-up;Partner Wall Ball Sit-Up;;https://www.youtube.com/watch?v=cPXQ015vnfQ
-61;wall-sit;Wall Sit;;https://www.youtube.com/watch?v=uYJtEDEVyXw
+49;wall-shoulder-stretch;Wall Shoulder Stretch;https://www.youtube.com/shorts/iVi9XAmb68k;
+50;barbell-muscle-snatch;Barbell Muscle Snatch;https://www.youtube.com/shorts/mJMNeLUIJRI;
+51;barbell-clean-and-jerk;Barbell Clean and Jerk;https://www.youtube.com/shorts/SxL0nX1zqck;https://www.youtube.com/watch?v=k3ElcZ6p6Xs
+52;barbell-hang-power-snatch;Barbell Hang Power Snatch;https://www.youtube.com/shorts/bIR0UTjYLiE;https://www.youtube.com/watch?v=o5guIJ0BltQ
+53;barbell-overhead-squat;Barbell Overhead Squat;https://www.youtube.com/shorts/u-0s2iuo_Xo;https://www.youtube.com/watch?v=RJ1bBpjnoUc
+54;barbell-hang-power-clean;Barbell Hang Power Clean;https://www.youtube.com/shorts/9qJI7AWxVaI;https://www.youtube.com/watch?v=OXVmoa-r2Zc
+55;dumbbell-push-press;Dumbbell Push Press;https://www.youtube.com/shorts/jyfNDp0reMU;
+56;farmer-s-carry;Farmer's Carry;https://www.youtube.com/shorts/tQDnznoktSQ;
+57;box-step-up;Box Step-Up;https://www.youtube.com/shorts/PdMZvO80LXU;https://www.youtube.com/watch?v=wdCXfEUHvrA
+58;partner-wall-ball-sit-up;Partner Wall Ball Sit-Up;https://www.youtube.com/shorts/lH07lZMS6SU;https://www.youtube.com/watch?v=cPXQ015vnfQ
+59;band-triceps-pushdown;Band Triceps Pushdown;https://www.youtube.com/shorts/5PCSJbwDP3Y;
+60;band-external-rotation;Band External Rotation;https://www.youtube.com/shorts/86y3ohi2WgI;https://www.youtube.com/watch?v=xikGlUaG3sE
+61;wall-sit;Wall Sit;https://www.youtube.com/shorts/pbFn1UW0PzA;https://www.youtube.com/watch?v=uYJtEDEVyXw
 62;wall-thoracic-extensions;Wall Thoracic Extensions;https://www.youtube.com/shorts/AH-hQqgo5p0;https://www.youtube.com/watch?v=t1orADsBLHQ
+63;barbell-power-clean;Barbell Power Clean;https://www.youtube.com/shorts/UBT4Du3UtRE;https://www.youtube.com/watch?v=KUH9IYjMcDQ
 64;air-squat;Air Squat;https://www.youtube.com/shorts/qi2uWme2JYY;
-67;bird-dog-crunch;Bird Dog Crunch;;https://www.youtube.com/watch?v=8Zvth3p8REw
-68;cossack-squat;Cossack Squat;;https://www.youtube.com/watch?v=4F6gco8w5Rk
-69;descanso;Descanso;;https://www.youtube.com/watch?v=ptE-3avSUsU
-71;goblet-squat-hold-press;Goblet Squat Hold Press;;https://www.youtube.com/watch?v=iv1Ujdy6Ms0
-75;power-clean;Power Clean;;https://www.youtube.com/watch?v=MoEDdC9OqDY
+65;arm-circles;Arm Circles;https://www.youtube.com/shorts/NN3WQ8Mbpn4;https://www.youtube.com/watch?v=HS7MJrdsk4w
+66;march-in-place;March in Place;https://www.youtube.com/shorts/WSK3xcrkF_I;https://www.youtube.com/watch?v=PHWkDN4Znoo
+67;bird-dog-crunch;Bird Dog Crunch;https://www.youtube.com/shorts/Dh4BTu01Y98;https://www.youtube.com/watch?v=8Zvth3p8REw
+68;cossack-squat;Cossack Squat;https://www.youtube.com/shorts/ZSkCYZ0fnYU;https://www.youtube.com/watch?v=4F6gco8w5Rk
+69;descanso;Descanso;https://www.youtube.com/shorts/2n0akWNX4_Y;https://www.youtube.com/watch?v=ptE-3avSUsU
+70;dynamic-hollow-hold;Dynamic Hollow Hold;https://www.youtube.com/shorts/N9ug7uc1jrI;https://www.youtube.com/watch?v=-zcoalZVNDg
+71;goblet-squat-hold-press;Goblet Squat Hold Press;https://www.youtube.com/shorts/lKfwtSvjmXE;https://www.youtube.com/watch?v=iv1Ujdy6Ms0
+72;scapular-wall-slides;Scapular Wall Slides;https://www.youtube.com/shorts/-tfX1OQVyaI;https://www.youtube.com/watch?v=IPvFil-3vzs
+73;spiderman-stretch-rotation;Spiderman Stretch Rotation;https://www.youtube.com/shorts/Kwk8fB8evF4;https://www.youtube.com/watch?v=IbNsbf7GCHk
+74;dead-bug-with-band-resistance;Dead Bug with Band Resistance;https://www.youtube.com/shorts/f-phCrhbh2I;https://www.youtube.com/watch?v=Lg3uw3-VUk8
+75;power-clean;Power Clean;https://www.youtube.com/shorts/emIOlqYeQvk;
+76;barbell-squat-clean;Barbell Squat Clean;https://www.youtube.com/shorts/O2dOfJQVvhI;https://www.youtube.com/watch?v=9Lgxnt4cthQ
+77;barbell-romanian-deadlift;Barbell Romanian Deadlift;https://www.youtube.com/shorts/SESAGXaV2TU;https://www.youtube.com/watch?v=sloFRT_CdjM
+78;partner-wall-ball-over-bar;Partner Wall Ball Over Bar;https://www.youtube.com/shorts/8YeUpC0JkME;https://www.youtube.com/watch?v=YO4jZjnQWko
+79;barbell-sumo-deadlift-high-pull;Barbell Sumo Deadlift High Pull;https://www.youtube.com/shorts/Whxg74rTC-c;https://www.youtube.com/watch?v=quQpCQDcmu0
 80;barbell-front-rack-reverse-lunge;Barbell Front Rack Reverse Lunge;https://www.youtube.com/shorts/UN8DMC8HBN0;https://www.youtube.com/watch?v=Nf8zKTquPjo
-84;isometric-lunge;Isometric Lunge;;https://www.youtube.com/watch?v=2_4Ik10_lo8
-85;kettlebell-ankle-mobility-drill;Kettlebell Ankle Mobility Drill;;https://www.youtube.com/watch?v=Ke_i3CabXF4
+81;wall-ball-box-over;Wall Ball Box Over;https://www.youtube.com/shorts/cgjlp8n5HIM;https://www.youtube.com/watch?v=uLPh_vpZTM0
+82;barbell-push-press;Barbell Push Press;https://www.youtube.com/shorts/ATRHMrIXTGc;https://www.youtube.com/watch?v=uaq5QOw-JPM
+83;couch-stretch;Couch Stretch;https://www.youtube.com/shorts/YaKkWRDLzMU;https://www.youtube.com/watch?v=1HpqLchgBYw
+84;isometric-lunge;Isometric Lunge;https://www.youtube.com/shorts/Ad3u-jMm4MI;
+85;kettlebell-ankle-mobility-drill;Kettlebell Ankle Mobility Drill;https://www.youtube.com/shorts/Ef0JDPSbNhg;
 86;doorway-chest-stretch;Doorway Chest Stretch;https://www.youtube.com/shorts/_jrDHH3vwII;https://www.youtube.com/watch?v=2mszEmo3pwc
+87;supine-figure-4-stretch;Supine Figure-4 Stretch;https://www.youtube.com/shorts/DIOKGYNCj5Q;https://www.youtube.com/watch?v=om2LBlCVY4Q
 88;dumbbell-overhead-hold;Dumbbell Overhead Hold;https://www.youtube.com/shorts/BBLvdf1evAw;https://www.youtube.com/watch?v=4SzP3PEkNXA
 89;single-leg-calf-raise;Single-Leg Calf Raise;https://www.youtube.com/shorts/3xcok2-AEbc;https://www.youtube.com/watch?v=o0OEAf7fCbI
-90;tibialis-raise;Tibialis Raise;;https://www.youtube.com/watch?v=fXWdHOrmzmE
+90;tibialis-raise;Tibialis Raise;https://www.youtube.com/shorts/wlPOU_ygytk;https://www.youtube.com/watch?v=fXWdHOrmzmE
+91;bar-pull-up;Bar Pull Up;https://www.youtube.com/shorts/nj1exWu_CMA;https://www.youtube.com/watch?v=EW4W_Yh7uw0
 92;bodyweight-handstand-push-up;Bodyweight Handstand Push-Up;https://www.youtube.com/shorts/-gWRmi8gaa0;https://www.youtube.com/watch?v=Uvkrhbm3qDY
-94;superman-hold;Superman Hold;;https://www.youtube.com/watch?v=U4tLt7kJEQE
+93;plank-hold;Plank Hold;https://www.youtube.com/shorts/GHYOm2fZKS4;https://www.youtube.com/watch?v=0_b0Sm36Rns
+94;superman-hold;Superman Hold;https://www.youtube.com/shorts/Qv3wjfo5yKo;https://www.youtube.com/watch?v=U4tLt7kJEQE
+95;hollow-hold;Hollow Hold;https://www.youtube.com/shorts/cLM5Pr0-bgc;https://www.youtube.com/watch?v=1oRugI1TFgM
+96;band-pull-apart;Band Pull-Apart;https://www.youtube.com/shorts/i3xY-I07r8Y;https://www.youtube.com/watch?v=UHpBIGqq_7M
+97;dynamic-warm-up;Dynamic Warm-Up;https://www.youtube.com/shorts/DDdHGUAjipE;https://www.youtube.com/watch?v=o3-ytL_ReA4
 98;4-6-breathing;4-6 Breathing;https://www.youtube.com/shorts/bJYnB3PtLtU;https://www.youtube.com/watch?v=0W6cmqqlTUU
-102;alternating-90-90-into-shin-box;Alternating 90/90 Into Shin Box;https://www.youtube.com/shorts/rPbuQTfpfl8;
+99;band-pass-through;Band Pass-Through;https://www.youtube.com/shorts/GvZNyZRaIvA;https://www.youtube.com/watch?v=UMRiHkocS4Q
+100;dead-bug-hold-with-dumbbell;Dead Bug Hold with Dumbbell;https://www.youtube.com/shorts/UHU5PpEitio;https://www.youtube.com/watch?v=jY1h2QZaezw
+101;hollow-rock;Hollow Rock;https://www.youtube.com/shorts/u1O9HUk3_jY;https://www.youtube.com/watch?v=y6oz3X6cWVw
+102;alternating-90-90-into-shin-box;Alternating 90/90 Into Shin Box;https://www.youtube.com/shorts/rPbuQTfpfl8;https://www.youtube.com/watch?v=i3m5FNtO4y4
 103;banded-triceps-extensions;Banded Triceps Extensions;https://www.youtube.com/shorts/A4rZbp6WAnY;https://www.youtube.com/watch?v=9ngNdtOdnLo
-109;hollow-to-superman-roll;Hollow to Superman Roll;;https://www.youtube.com/watch?v=Gz9ufwM4gUk
-113;squat-press-out;Squat Press-Out;;https://www.youtube.com/watch?v=MhYF_Lhw-FQ
-115;toe-touch-sit-up;Toe Touch Sit-Up;;https://www.youtube.com/watch?v=hvdGWObB4mQ
-116;weighted-bird-dog;Weighted Bird Dog;;https://www.youtube.com/watch?v=QWLyT0XcqtU
-119;barbell-deadlift-to-knee-height;Barbell Deadlift to Knee Height;;https://www.youtube.com/watch?v=BuPH4FaGZGw
-120;walking;Walking;;https://www.youtube.com/watch?v=kLvCLZ-sHZU
+104;barbell-bicep-curl;Barbell Bicep Curl;https://www.youtube.com/shorts/FGHIJNlCjW8;
+105;barbell-good-morning;Barbell Good Morning;https://www.youtube.com/shorts/F1o30kVg05c;https://www.youtube.com/watch?v=d_jIFk1fLsM
+106;barbell-high-hang-power-clean;Barbell High Hang Power Clean;https://www.youtube.com/shorts/L-M-L10f9Mg;https://www.youtube.com/watch?v=enFXDetFgVk
+107;bent-over-dumbbell-lateral-raise;Bent-Over Dumbbell Lateral Raise;https://www.youtube.com/shorts/xqYqbE81rGY;https://www.youtube.com/watch?v=buJ0FrI8dYs
+108;dead-bug;Dead Bug;https://www.youtube.com/shorts/O4NrnS4r9js;https://www.youtube.com/watch?v=CM61w_n5u8s
+109;hollow-to-superman-roll;Hollow to Superman Roll;https://www.youtube.com/shorts/nPrCfcHAe5g;https://www.youtube.com/watch?v=Gz9ufwM4gUk
+110;kettlebell-sumo-deadlift-high-pull;Kettlebell Sumo Deadlift High Pull;https://www.youtube.com/shorts/RlWeMM9AK84;https://www.youtube.com/watch?v=_2ogVhKC1zQ
+111;sled-pull;Sled Pull;https://www.youtube.com/shorts/oW0BhMBcNu4;https://www.youtube.com/watch?v=319K_2ayVG8
+112;snatch-grip-deadlift;Snatch Grip Deadlift;https://www.youtube.com/shorts/USP5k2aWXCE;https://www.youtube.com/watch?v=zgpLwCptzoI
+113;squat-press-out;Squat Press-Out;https://www.youtube.com/shorts/tOkLX5fG8Uk;
+114;strict-knees-to-elbows;Strict Knees to Elbows;https://www.youtube.com/shorts/S57s7G32-gc;https://www.youtube.com/watch?v=4tEQHK3C0-Q
+115;toe-touch-sit-up;Toe Touch Sit-Up;https://www.youtube.com/shorts/czc4xI_xb38;
+116;weighted-bird-dog;Weighted Bird Dog;https://www.youtube.com/shorts/_rCC3J0Bt3A;https://www.youtube.com/watch?v=QWLyT0XcqtU
+117;weighted-plank;Weighted Plank;https://www.youtube.com/shorts/EbyWCq2xo7s;https://www.youtube.com/watch?v=5slRuRuc9Ss
+118;kettlebell-windmill;Kettlebell Windmill;https://www.youtube.com/shorts/csrdRVvowBY;
+119;barbell-deadlift-to-knee-height;Barbell Deadlift to Knee Height;https://www.youtube.com/shorts/-vdGkDWHM0I;https://www.youtube.com/watch?v=BuPH4FaGZGw
+120;walking;Walking;https://www.youtube.com/shorts/czAoAjimkeA;
+121;barbell-hang-clean;Barbell Hang Clean;https://www.youtube.com/shorts/oRtHe692J7M;https://www.youtube.com/watch?v=GLrYmhgwCmc
 122;deficit-banded-deadlift;Deficit Banded Deadlift;https://www.youtube.com/shorts/Cu0oCr1A94E;https://www.youtube.com/watch?v=EAe2x19HOPY
+123;single-leg-toes-to-bar;Single-Leg Toes-to-Bar;https://www.youtube.com/shorts/CfFeWEmqyUw;https://www.youtube.com/watch?v=9ikbXIV4Tj8
+124;bodyweight-burpee;Bodyweight Burpee;https://www.youtube.com/shorts/1h5hXPF-z1U;https://www.youtube.com/watch?v=p60qYDnrjXE
 125;rope-climb;Rope Climb;https://www.youtube.com/shorts/9CCwGfPB_QE;https://www.youtube.com/watch?v=BNZGSeFRmis
 126;dumbbell-back-rack-lunge;Dumbbell Back Rack Lunge;https://www.youtube.com/shorts/tCDuhSrhQHw;https://www.youtube.com/watch?v=Gs7Lms7qfpA
-127;dumbbell-hang-clean-and-push-jerk;Dumbbell Hang Clean and Push Jerk;;https://www.youtube.com/watch?v=8rGqXr3hhsE
-128;squat-jump-to-plate;Squat Jump to Plate;;https://www.youtube.com/watch?v=ZHZrUGQbp-c
-130;weighted-sit-up;Weighted Sit-Up;;https://www.youtube.com/watch?v=ntR5bfM-pQ4
+127;dumbbell-hang-clean-and-push-jerk;Dumbbell Hang Clean and Push Jerk;https://www.youtube.com/shorts/srLO7XsKd-w;
+128;squat-jump-to-plate;Squat Jump to Plate;https://www.youtube.com/shorts/JCdnFZCIR74;https://www.youtube.com/watch?v=ZHZrUGQbp-c
+129;wall-ball-run;Wall Ball Run;https://www.youtube.com/shorts/iqe-qV1IUYo;https://www.youtube.com/watch?v=OhXA7QrrFI8
+130;weighted-sit-up;Weighted Sit-Up;https://www.youtube.com/shorts/a1TU-wnB96g;
+131;barbell-push-jerk;Barbell Push Jerk;https://www.youtube.com/shorts/FiYZ_BL8nbQ;https://www.youtube.com/watch?v=r93kPQ7FSlU
+132;standing-hamstring-stretch;Standing Hamstring Stretch;https://www.youtube.com/shorts/04uwH5r6BO8;https://www.youtube.com/watch?v=2J2HlRek2fU
+133;weighted-side-plank;Weighted Side Plank;https://www.youtube.com/shorts/XoNa313QQt0;
 134;dumbbell-bench-press;Dumbbell Bench Press;https://www.youtube.com/shorts/AXQaVsjB6Rg;https://www.youtube.com/watch?v=IcLE6zdKuFY
+135;standing-quad-stretch;Standing Quad Stretch;https://www.youtube.com/shorts/95GBfWtdcWE;https://www.youtube.com/watch?v=qXxT5BA05dQ
 136;ankle-mobility-rock;Ankle Mobility Rock;https://www.youtube.com/shorts/VXeAn7IAKhc;https://www.youtube.com/watch?v=HGgGPnDOo8A
-139;calf-raise-hold;Calf Raise Hold;;https://www.youtube.com/watch?v=-RaXKFnUQi4
-148;sandbag-carry;Sandbag Carry;;https://www.youtube.com/watch?v=z2gWVwfJYvY
+137;barbell-high-hang-squat-clean;Barbell High Hang Squat Clean;https://www.youtube.com/shorts/U2O1SXYS9sc;https://www.youtube.com/watch?v=AZJd-W6UX2g
+138;calf-raise;Calf Raise;https://www.youtube.com/shorts/OFypdFDFcPs;https://www.youtube.com/watch?v=tZ5WT9u6F0o
+139;calf-raise-hold;Calf Raise Hold;https://www.youtube.com/shorts/f_eiwnM0rg8;https://www.youtube.com/watch?v=-RaXKFnUQi4
+140;clamshell-hold;Clamshell Hold;https://www.youtube.com/shorts/IvzH2XKGG10;
+141;core-overhead-hold-with-side-bend;Core Overhead Hold with Side Bend;https://www.youtube.com/shorts/76fXUzG4xUs;
+142;half-kneeling-hip-flexor-hamstring-dynamic-stretch;Half Kneeling Hip Flexor & Hamstring Dynamic Stretch;https://www.youtube.com/shorts/4nenH70DHtE;https://www.youtube.com/watch?v=0sO5sG7WMq8
+143;half-kneeling-ankle-dorsiflexion-stretch;Half-Kneeling Ankle Dorsiflexion Stretch;https://www.youtube.com/shorts/oQLL7CwDghQ;
+144;half-kneeling-windmill-rotation-and-side-bend;Half-Kneeling Windmill Rotation and Side Bend;https://www.youtube.com/shorts/yV0ph5cJ0xs;
+145;overhead-squat;Overhead Squat;https://www.youtube.com/shorts/Kk5yPZyPVpI;
+146;pigeon-rotation;Pigeon Rotation;https://www.youtube.com/shorts/SP8vaCc3Yoo;
+147;quadruped-thoracic-rotation;Quadruped Thoracic Rotation;https://www.youtube.com/shorts/BtSvRnPSlyQ;
+148;sandbag-carry;Sandbag Carry;https://www.youtube.com/shorts/__Ujy19CiG0;
+149;single-leg-wall-sit;Single-Leg Wall Sit;https://www.youtube.com/shorts/7kR6hAQPSGg;
+150;supinated-band-pull-apart;Supinated Band Pull-Apart;https://www.youtube.com/shorts/t3RE6maZbvo;
+151;towel-isometric-curl;Towel Isometric Curl;https://www.youtube.com/shorts/sSkgDiw0Fb0;
+152;world-s-greatest-stretch;World's Greatest Stretch;https://www.youtube.com/shorts/8Fp1PXkjlkk;
+153;bodyweight-push-up;Bodyweight Push Up;https://www.youtube.com/shorts/U1-iqVD7yyU;
+154;plank-shoulder-taps;Plank Shoulder Taps;https://www.youtube.com/shorts/PGMgyTeq_vY;
+155;side-plank;Side Plank;https://www.youtube.com/shorts/zXixhinzTXA;
+156;hanging-knees-to-elbows;Hanging Knees to Elbows;https://www.youtube.com/shorts/knTH0EVFd1w;
 157;alternating-heel-touches;Alternating Heel Touches;https://www.youtube.com/shorts/5KlbrVTxNTA;
+158;bodyweight-glute-bridge;Bodyweight Glute Bridge;https://www.youtube.com/shorts/zPy-10qtNnE;
+159;mountain-climbers;Mountain Climbers;https://www.youtube.com/shorts/bkLDgMAvRfU;
+160;kettlebell-front-squat;Kettlebell Front Squat;https://www.youtube.com/shorts/sjmKjdK-TW0;
 161;90-90-hip-internal-rotation-lift-off;90/90 Hip Internal Rotation Lift-Off;https://www.youtube.com/shorts/nkalPsz40FY;
+162;barbell-bent-over-row;Barbell Bent Over Row;https://www.youtube.com/shorts/gfyD240IyDo;
+163;bodyweight-hollow-body-hold;Bodyweight Hollow Body Hold;https://www.youtube.com/shorts/dJ4soxphRhc;
+164;high-pull-external-rotation;High Pull + External Rotation;https://www.youtube.com/shorts/_-ZKHpLyVH8;
+165;jumping-lunge;Jumping Lunge;https://www.youtube.com/shorts/plEYJgPUDXE;
+166;pike-hold;Pike Hold;https://www.youtube.com/shorts/8ozTU66Mz18;
+167;single-arm-dumbbell-push-press;Single-Arm Dumbbell Push Press;https://www.youtube.com/shorts/9R02wIh3oEI;
+168;single-leg-dumbbell-romanian-deadlift;Single-Leg Dumbbell Romanian Deadlift;https://www.youtube.com/shorts/FEKVJoVjFrA;
+169;toe-touch-crunch;Toe Touch Crunch;https://www.youtube.com/shorts/D5CGLHyCYvA;
+170;wall-shoulder-external-rotation;Wall Shoulder External Rotation;https://www.youtube.com/shorts/OUz45G6PwiE;
 171;ab-wheel-kneeling-rollout;Ab Wheel Kneeling Rollout;https://www.youtube.com/shorts/Wz1wJz79AMY;
 172;alternating-kettlebell-clean-and-press;Alternating Kettlebell Clean and Press;https://www.youtube.com/shorts/794o0fw7cKo;
 173;alternating-kettlebell-row;Alternating Kettlebell Row;https://www.youtube.com/shorts/Fy6wxkRgTRo;
+174;alternating-spiderman-stretch;Alternating Spiderman Stretch;https://www.youtube.com/shorts/vjSg5_55XLo;
 175;american-kettlebell-swing;American Kettlebell Swing;https://www.youtube.com/shorts/IAhu0WpdDKY;
-205;hanging-leg-raise-with-rotation-over-box;Hanging Leg Raise with Rotation Over Box;;https://www.youtube.com/watch?v=2TfDh44E5lc
+176;band-alternating-pass-through;Band Alternating Pass Through;https://www.youtube.com/shorts/-3Eaphlb9Bk;
+177;band-row;Band Row;https://www.youtube.com/shorts/UphbuYr8v_k;
+178;band-scapular-retraction-row;Band Scapular Retraction Row;https://www.youtube.com/shorts/H_zr6KI-oTY;
+179;banded-ankle-dorsiflexion-stretch;Banded Ankle Dorsiflexion Stretch;https://www.youtube.com/shorts/8xGFHtN6Q7U;
+180;banded-lat-pulldown;Banded Lat Pulldown;https://www.youtube.com/shorts/ijWUDWYE8L0;
+181;banded-prone-leg-curl;Banded Prone Leg Curl;https://www.youtube.com/shorts/L2_wFqip_g0;
+182;barbell-low-hang-power-clean;Barbell Low Hang Power Clean;https://www.youtube.com/shorts/ng3uSlzBDaw;
+183;barbell-shrug;Barbell Shrug;https://www.youtube.com/shorts/FGll7P0OZnA;
+184;barbell-stiff-leg-deadlift;Barbell Stiff-Leg Deadlift;https://www.youtube.com/shorts/Crln6_n_0XA;
+185;bear-crawl-hold;Bear Crawl Hold;https://www.youtube.com/shorts/6zwZFfF9WEY;
+186;bird-dog-hold;Bird Dog Hold;https://www.youtube.com/shorts/1Ss3EA94v1I;
+187;bulgarian-split-squat;Bulgarian Split Squat;https://www.youtube.com/shorts/_mhEk3TJ4Ng;
+188;burpee-to-bar;Burpee to Bar;https://www.youtube.com/shorts/F6ASdD3uGXY;
+189;counterbalance-squat;Counterbalance Squat;https://www.youtube.com/shorts/7ild3gQGUrc;
+190;cross-body-mountain-climbers;Cross Body Mountain Climbers;https://www.youtube.com/shorts/2Qr8nK6tb1M;
+191;db-lateral-step-over;DB Lateral Step-Over;https://www.youtube.com/shorts/ddOibhnjNGc;
+192;dual-dumbbell-snatch-with-burpee;Dual Dumbbell Snatch with Burpee;https://www.youtube.com/shorts/T9zFPRLMFk0;
+193;dumbbell-burpee-snatch;Dumbbell Burpee Snatch;https://www.youtube.com/shorts/y7QskNFjjAU;
+194;dumbbell-deadlift;Dumbbell Deadlift;https://www.youtube.com/shorts/hGIH6juQI0M;
+195;dumbbell-front-raise;Dumbbell Front Raise;https://www.youtube.com/shorts/vjrPkNeY-UY;
+196;dumbbell-hip-thrust;Dumbbell Hip Thrust;https://www.youtube.com/shorts/tYwe2Jb2Ozw;
+197;dumbbell-reverse-lunge;Dumbbell Reverse Lunge;https://www.youtube.com/shorts/GaRjsVpzmq0;
+198;dumbbell-romanian-deadlift;Dumbbell Romanian Deadlift;https://www.youtube.com/shorts/pt8CIB7if5Y;
+199;dumbbell-row;Dumbbell Row;https://www.youtube.com/shorts/UqU5AYd_hEY;
+200;dumbbell-wall-sit;Dumbbell Wall Sit;https://www.youtube.com/shorts/veJxYY4-ja4;
+201;goblet-squat;Goblet Squat;https://www.youtube.com/shorts/M1njC_1yAk4;
+202;half-kneel-banded-lat-stretch;Half Kneel Banded Lat Stretch;https://www.youtube.com/shorts/aRhzOubZ-DU;
+203;half-kneeling-thoracic-rotation;Half Kneeling Thoracic Rotation;https://www.youtube.com/shorts/2SMKsbsr77o;
+204;hanging-flutter-kicks;Hanging Flutter Kicks;https://www.youtube.com/shorts/89ibBUeRJGU;
+205;hanging-leg-raise-with-rotation-over-box;Hanging Leg Raise with Rotation Over Box;https://www.youtube.com/shorts/_vzA-8t6zqE;https://www.youtube.com/watch?v=2TfDh44E5lc
 206;heel-elevated-goblet-squat;Heel-Elevated Goblet Squat;https://www.youtube.com/shorts/24AqeXHI_2w;https://www.youtube.com/watch?v=p51NiReDMMg
-207;hip-rotations-in-squat;Hip Rotations in Squat;;https://www.youtube.com/watch?v=2TjIGONm630
-221;kettlebell-turkish-sit-up;Kettlebell Turkish Sit-Up;;https://www.youtube.com/watch?v=wjjdAepJdmg
+207;hip-rotations-in-squat;Hip Rotations in Squat;https://www.youtube.com/shorts/-gdvIqtHPu0;
+208;hollow-hold-pass;Hollow Hold Pass;https://www.youtube.com/shorts/Qddvsyf92n0;
+209;i-y-t-raises;I-Y-T Raises;https://www.youtube.com/shorts/ecOMabAPXS0;
+210;inchworm;Inchworm;https://www.youtube.com/shorts/OPWesvqp2BY;
+211;isometric-push-up-hold;Isometric Push-Up Hold;https://www.youtube.com/shorts/Gh9VitpZGpQ;
+212;isometric-split-squat-hold;Isometric Split Squat Hold;https://www.youtube.com/shorts/DFgY97m1YJ4;
+213;jump-squat;Jump Squat;https://www.youtube.com/shorts/yCA5-b13JMM;
+214;kb-dead-bug;KB Dead Bug;https://www.youtube.com/shorts/rFS5UGGe77k;
+215;kettlebell-box-step-over;Kettlebell Box Step-Over;https://www.youtube.com/shorts/EQnmfyR8uko;
+216;kettlebell-deadlift;Kettlebell Deadlift;https://www.youtube.com/shorts/S9pB4loBztk;
+217;kettlebell-jumping-lunge;Kettlebell Jumping Lunge;https://www.youtube.com/shorts/J6fenb0JsFI;
+218;kettlebell-pullover-on-wall-ball;Kettlebell Pullover on Wall Ball;https://www.youtube.com/shorts/GsaP5An2vOE;
+219;kettlebell-romanian-deadlift;Kettlebell Romanian Deadlift;https://www.youtube.com/shorts/11g53AzwHow;
+220;kettlebell-single-leg-romanian-deadlift;Kettlebell Single-Leg Romanian Deadlift;https://www.youtube.com/shorts/Wye0k4BsCwg;
+221;kettlebell-turkish-sit-up;Kettlebell Turkish Sit-Up;https://www.youtube.com/shorts/S4aMZkfpX5o;https://www.youtube.com/watch?v=wjjdAepJdmg
+222;kettlebell-upright-row;Kettlebell Upright Row;https://www.youtube.com/shorts/9mjJq5P1ihU;
 223;l-sit-hold;L-Sit Hold;https://www.youtube.com/shorts/KPPPA5W9zNA;https://www.youtube.com/watch?v=oeiGgc8KWOs
-225;lateral-raise-to-overhead;Lateral Raise to Overhead;;https://www.youtube.com/watch?v=BaSF1awuv3Q
-227;plank-to-opposite-toe-touch;Plank to Opposite Toe Touch;;https://www.youtube.com/watch?v=Ix1iKRYMg80
-228;plank-up-down;Plank Up-Down;;https://www.youtube.com/watch?v=CClPHsPVAEI
-233;sandbag-walking-lunges;Sandbag Walking Lunges;;https://www.youtube.com/watch?v=tmUPvXQoPy4
-241;stability-ball-plate-crunch;Stability Ball Plate Crunch;;https://www.youtube.com/watch?v=vdTmJgkRDxg
+224;lateral-lunge;Lateral Lunge;https://www.youtube.com/shorts/HSIgkKdGwOA;
+225;lateral-raise-to-overhead;Lateral Raise to Overhead;https://www.youtube.com/shorts/sspd6y24iz0;https://www.youtube.com/watch?v=BaSF1awuv3Q
+226;lunge-with-open-rotation;Lunge with Open Rotation;https://www.youtube.com/shorts/BcZ0qeI1fR0;
+227;plank-to-opposite-toe-touch;Plank to Opposite Toe Touch;https://www.youtube.com/shorts/aMgCKVmfVDc;https://www.youtube.com/watch?v=Ix1iKRYMg80
+228;plank-up-down;Plank Up-Down;https://www.youtube.com/shorts/RZHHmTT0mYc;
+229;plate-jump-over-and-squat;Plate Jump Over and Squat;https://www.youtube.com/shorts/JFhH9Qd3QrA;
+230;quadruped-rock-back;Quadruped Rock Back;https://www.youtube.com/shorts/vwKpXT9djHQ;
+231;reverse-snow-angels;Reverse Snow Angels;https://www.youtube.com/shorts/RQfflhGV-YA;
+232;sally-up-sally-down;Sally Up Sally Down;https://www.youtube.com/shorts/LWxVLgnImts;
+233;sandbag-walking-lunges;Sandbag Walking Lunges;https://www.youtube.com/shorts/7t_GtCkxrO8;
+234;scapular-plank-hold;Scapular Plank Hold;https://www.youtube.com/shorts/esXNbVpEW0I;
+235;shoulder-press;Shoulder Press;https://www.youtube.com/shorts/r2c7VXc7O08;
+236;single-leg-pallof-press;Single-Leg Pallof Press;https://www.youtube.com/shorts/CfDQsbm0hs0;
+237;single-leg-v-up;Single-Leg V-Up;https://www.youtube.com/shorts/R8MJdP764MU;
+238;snatch;Snatch;https://www.youtube.com/shorts/Y_P5n0ge5Rg;
+239;snatch-with-pause-at-knee;Snatch with Pause at Knee;https://www.youtube.com/shorts/egblQ_-ohww;
+240;split-squat-calf-raise;Split Squat Calf Raise;https://www.youtube.com/shorts/8K2Wgi3lAIs;
+241;stability-ball-plate-crunch;Stability Ball Plate Crunch;https://www.youtube.com/shorts/rznK3nLuov8;
+242;tempo-push-up;Tempo Push-Up;https://www.youtube.com/shorts/MZGOhesaEzA;
+243;tempo-squat-3-1-3;Tempo Squat 3-1-3;https://www.youtube.com/shorts/TP7N3qPWGmY;
+244;towel-isometric-row;Towel Isometric Row;https://www.youtube.com/shorts/yKA4rXftVvM;
 245;wall-shoulder-car;Wall Shoulder CAR;https://www.youtube.com/shorts/yKJ2nV60MxA;https://www.youtube.com/watch?v=woHBBtB45uc
-253;ring-strict-muscle-up;Ring Strict Muscle Up;;https://www.youtube.com/watch?v=fp6FgIYpKKQ
-256;ring-dip;Ring Dip;;https://www.youtube.com/watch?v=_X0ZtbFF1O8
-257;ghd-sit-up;GHD Sit-Up;;https://www.youtube.com/watch?v=NfKgLL9w4Tw
-261;ghd-back-extension;GHD Back Extension;;https://www.youtube.com/watch?v=tnypXSH1zUg
-270;ring-row;Ring Row;;https://www.youtube.com/watch?v=zVvcFDvObUo
-273;barbell-inverted-row;Barbell Inverted Row;;https://www.youtube.com/watch?v=fsVh2FBEpzI
-274;wall-walk;Wall Walk;;https://www.youtube.com/watch?v=q7uyfZyqSFE
+246;wall-sit-with-leg-extension;Wall Sit with Leg Extension;https://www.youtube.com/shorts/qwxYdV7cEus;
+247;wall-squat-hold;Wall Squat Hold;https://www.youtube.com/shorts/8uNFcVeMAsg;
+248;weighted-butterfly-sit-up;Weighted Butterfly Sit-Up;https://www.youtube.com/shorts/Vb4xuTx2p78;
+249;weighted-hollow-rock;Weighted Hollow Rock;https://www.youtube.com/shorts/RTd-puFC2Jk;
+250;y-raises;Y Raises;https://www.youtube.com/shorts/1dJjn8nPBNM;
+251;bodyweight-squat;Bodyweight Squat;https://www.youtube.com/shorts/9hw9jAv4pKg;
+252;bodyweight-sit-up;Bodyweight Sit Up;https://www.youtube.com/shorts/SOXwYbnU3sw;
+253;ring-strict-muscle-up;Ring Strict Muscle Up;https://www.youtube.com/shorts/CaLSvcHu99A;https://www.youtube.com/watch?v=fp6FgIYpKKQ
+254;double-under;Double Under;https://www.youtube.com/shorts/P_GY4vEeXOA;
+255;chest-to-bar-pull-up;Chest-to-Bar Pull-Up;https://www.youtube.com/shorts/YQaTpC9YH20;
+256;ring-dip;Ring Dip;https://www.youtube.com/shorts/lMqQ21oK0d4;
+257;ghd-sit-up;GHD Sit-Up;https://www.youtube.com/shorts/VO3nFY5vGbw;
+258;bodyweight-walking-lunge;Bodyweight Walking Lunge;https://www.youtube.com/shorts/6ZjF8Cj8_Yk;
+259;double-dumbbell-overhead-walking-lunge;Double Dumbbell Overhead Walking Lunge;https://www.youtube.com/shorts/pI-LIZf1Wi8;
+260;barbell-bench-press;Barbell Bench Press;https://www.youtube.com/shorts/sRw2dyV6ir4;
+261;ghd-back-extension;GHD Back Extension;https://www.youtube.com/shorts/jH8kr16qP4g;https://www.youtube.com/watch?v=tnypXSH1zUg
+262;negative-push-up;Negative Push-Up;https://www.youtube.com/shorts/EoMJ2He3aLI;
+263;walking-lunge;Walking Lunge;https://www.youtube.com/shorts/LLmFrNaFhFQ;
+264;barbell-upright-row;Barbell Upright Row;https://www.youtube.com/shorts/2onraIJ0jAI;
+265;bicycle-crunch;Bicycle Crunch;https://www.youtube.com/shorts/rI0r2UOHXqk;
+266;cool-down-stretch;Cool-Down Stretch;https://www.youtube.com/shorts/l1Xr9myspfo;
+267;dumbbell-devil-s-press;Dumbbell Devil's Press;https://www.youtube.com/shorts/_X3D2y23p5U;
+268;dumbbell-front-rack-lunge;Dumbbell Front Rack Lunge;https://www.youtube.com/shorts/xzNRwNPu5Kk;
+269;nordic-hamstring-curl;Nordic Hamstring Curl;https://www.youtube.com/shorts/bv4MIs-DiBM;
+270;ring-row;Ring Row;https://www.youtube.com/shorts/gVl4KhaZaPg;https://www.youtube.com/watch?v=zVvcFDvObUo
+271;seated-leg-tucks;Seated Leg Tucks;https://www.youtube.com/shorts/2CVrppEWmlw;
+272;superband-shoulder-dislocates;Superband Shoulder Dislocates;https://www.youtube.com/shorts/WGWfgTUGL6k;
+273;barbell-inverted-row;Barbell Inverted Row;https://www.youtube.com/shorts/pZig2KyGK8Y;https://www.youtube.com/watch?v=fsVh2FBEpzI
+274;wall-walk;Wall Walk;https://www.youtube.com/shorts/ylyaPdFJANc;https://www.youtube.com/watch?v=q7uyfZyqSFE
+275;dumbbell-split-clean;Dumbbell Split Clean;https://www.youtube.com/shorts/nbs0vH5jPwo;
+276;kettlebell-snatch;Kettlebell Snatch;https://www.youtube.com/shorts/Z1KSVb3milg;
+277;knee-push-up;Knee Push-Up;https://www.youtube.com/shorts/Bh8WGRMAhsg;
+278;med-ball-box-step-over;Med-Ball Box Step-Over;https://www.youtube.com/shorts/SREJDsY_ekk;
 279;oblique-crunch;Oblique Crunch;https://www.youtube.com/shorts/ON8WgmzUIq0;https://www.youtube.com/watch?v=mEZ9KoARYeE
-280;ring-handstand-push-up;Ring Handstand Push-Up;;https://www.youtube.com/watch?v=iTe8X_kOawo
-281;side-lying-thoracic-opening;Side Lying Thoracic Opening;;https://www.youtube.com/watch?v=MXrQ-3cYJqk
-286;band-woodchopper;Band Woodchopper;;https://www.youtube.com/watch?v=_mwW76HkmEU
-288;bar-muscle-up;Bar Muscle-Up;;https://www.youtube.com/watch?v=tq6NQEL-f4c
-305;jumping-jack;Jumping Jack;;https://www.youtube.com/watch?v=zZlMz1CfLCc
-311;lateral-shuffle;Lateral Shuffle;;https://www.youtube.com/watch?v=_Z9Yjf-G2kQ
-315;prone-around-the-world;Prone Around the World;;https://www.youtube.com/watch?v=AIEUakgGHn4
-319;skater-jump;Skater Jump;;https://www.youtube.com/watch?v=i1hWBQUR_8w
-322;standing-cross-crunch;Standing Cross Crunch;;https://www.youtube.com/watch?v=af-znhrttng
-323;standing-knees-to-elbow;Standing Knees to Elbow;;https://www.youtube.com/watch?v=9UGBuUIv4YA
+280;ring-handstand-push-up;Ring Handstand Push-Up;https://www.youtube.com/shorts/v7NS4RBodHs;https://www.youtube.com/watch?v=iTe8X_kOawo
+281;side-lying-thoracic-opening;Side Lying Thoracic Opening;https://www.youtube.com/shorts/72KI4IZVKRY;
+282;band-hammer-curl-to-triceps-kickback;Band Hammer Curl to Triceps Kickback;https://www.youtube.com/shorts/2r48caBWHLI;
+283;band-rdl-to-bent-over-row;Band RDL to Bent Over Row;https://www.youtube.com/shorts/N5CgnJsKyx0;
+284;band-shoulder-toss;Band Shoulder Toss;https://www.youtube.com/shorts/KrkhcsyB-tc;
+285;band-squat-to-front-raise;Band Squat to Front Raise;https://www.youtube.com/shorts/FGlXiiQCiOk;
+286;band-woodchopper;Band Woodchopper;https://www.youtube.com/shorts/dbAlcb1TiT8;https://www.youtube.com/watch?v=_mwW76HkmEU
+287;banded-glute-kickback;Banded Glute Kickback;https://www.youtube.com/shorts/Ji3fDXcEGX0;
+288;bar-muscle-up;Bar Muscle-Up;https://www.youtube.com/shorts/uOfEV4yJ_Tg;
+289;barbell-hang-clean-and-jerk;Barbell Hang Clean and Jerk;https://www.youtube.com/shorts/E_hlxIuEsj0;
+290;barbell-hang-muscle-clean-and-press;Barbell Hang Muscle Clean and Press;https://www.youtube.com/shorts/JkRh-XYOrh0;
+291;barbell-hang-power-cluster;Barbell Hang Power Cluster;https://www.youtube.com/shorts/NHZWvpNWisE;
+292;barbell-lunge;Barbell Lunge;https://www.youtube.com/shorts/44PSfmF2UQM;
+293;barbell-strict-press;Barbell Strict Press;https://www.youtube.com/shorts/X2POTyd-bX0;
+294;bodyweight-pistol-squat;Bodyweight Pistol Squat;https://www.youtube.com/shorts/pMGVnTXiSdE;
+295;bottom-half-squat;Bottom-Half Squat;https://www.youtube.com/shorts/o439marties;
+296;boxer-shuffle;Boxer Shuffle;https://www.youtube.com/shorts/0NYd3ThzF7Y;
+297;deep-squat-hold;Deep Squat Hold;https://www.youtube.com/shorts/ZVqe5w2XOUA;
+298;dumbbell-bicep-curl;Dumbbell Bicep Curl;https://www.youtube.com/shorts/UTspvLnHBT8;
+299;dumbbell-farmer-hold;Dumbbell Farmer Hold;https://www.youtube.com/shorts/b--1Rov5WRc;
+300;dumbbell-one-arm-overhead-lunge;Dumbbell One-Arm Overhead Lunge;https://www.youtube.com/shorts/0BXU5pzAlnQ;
+301;dumbbell-thruster;Dumbbell Thruster;https://www.youtube.com/shorts/01RdZmQDGmg;
+302;ground-pull-up;Ground Pull-Up;https://www.youtube.com/shorts/XItZpjrvvtE;
+303;high-knee-clap;High Knee Clap;https://www.youtube.com/shorts/Q8WG3m2BbQg;
+304;high-knees;High Knees;https://www.youtube.com/shorts/51rIRwKUXIM;
+305;jumping-jack;Jumping Jack;https://www.youtube.com/shorts/pTs5xdY2-qY;https://www.youtube.com/watch?v=zZlMz1CfLCc
+306;kettlebell-clean-and-jerk;Kettlebell Clean and Jerk;https://www.youtube.com/shorts/25CWvQsYtOs;
+307;kettlebell-ground-to-overhead;Kettlebell Ground-to-Overhead;https://www.youtube.com/shorts/Q588vkp9_U4;
+308;kettlebell-leg-overs;Kettlebell Leg Overs;https://www.youtube.com/shorts/IO_id1k0jRs;
+309;kettlebell-push-up;Kettlebell Push-Up;https://www.youtube.com/shorts/AlDW1zJXCEo;
+310;kneeling-squat;Kneeling Squat;https://www.youtube.com/shorts/QNAw30QGS9I;
+311;lateral-shuffle;Lateral Shuffle;https://www.youtube.com/shorts/K2G9gWR-OQA;https://www.youtube.com/watch?v=_Z9Yjf-G2kQ
+312;lying-leg-raise;Lying Leg Raise;https://www.youtube.com/shorts/cLGovUGbGfQ;
+313;pike-walk;Pike Walk;https://www.youtube.com/shorts/rja4fwPun8c;
+314;plank-knee-tap;Plank Knee Tap;https://www.youtube.com/shorts/ToP-4FvHK6s;
+315;prone-around-the-world;Prone Around the World;https://www.youtube.com/shorts/vSUjOrzAyVI;
+316;reach-up-crunch;Reach-Up Crunch;https://www.youtube.com/shorts/sXBzMmK4xL4;
+317;seated-leg-compression;Seated Leg Compression;https://www.youtube.com/shorts/O0YfAiZ-33k;
+318;shadow-boxing;Shadow Boxing;https://www.youtube.com/shorts/BTV_R2DSp6M;
+319;skater-jump;Skater Jump;https://www.youtube.com/shorts/gUkcTYE8K5o;https://www.youtube.com/watch?v=i1hWBQUR_8w
+320;sprint-in-place;Sprint In Place;https://www.youtube.com/shorts/KdsFNvIEHo4;
+321;squat-to-toe-raise;Squat to Toe Raise;https://www.youtube.com/shorts/xtOwD2TmyZY;
+322;standing-cross-crunch;Standing Cross Crunch;https://www.youtube.com/shorts/8jYNQBvbD18;
+323;standing-knees-to-elbow;Standing Knees to Elbow;https://www.youtube.com/shorts/Eg-OMkrOgpg;https://www.youtube.com/watch?v=9UGBuUIv4YA
 324;step-jack;Step Jack;https://www.youtube.com/shorts/8F9CHbCZwMQ;https://www.youtube.com/watch?v=rqHuS8Y2OyA
-325;upward-to-downward-dog;Upward to Downward Dog;;https://www.youtube.com/watch?v=Jrth-OZmx4o
+325;upward-to-downward-dog;Upward to Downward Dog;https://www.youtube.com/shorts/g8jbRQA0jiI;https://www.youtube.com/watch?v=Jrth-OZmx4o
+326;weighted-box-step-up;Weighted Box Step-Up;https://www.youtube.com/shorts/9v8NRTeyTWg;
 327;wide-negative-push-up;Wide Negative Push-Up;https://www.youtube.com/shorts/Pj4VTg_qeAA;https://www.youtube.com/watch?v=sC4SP_E4hmM
+328;open-the-gate;Open the Gate;https://www.youtube.com/shorts/E-NLti3GGt0;
+329;candlestick-to-straddle-stretch;Candlestick to Straddle Stretch;https://www.youtube.com/shorts/gugx5nzXSss;
+330;barbell-cluster;Barbell Cluster;https://www.youtube.com/shorts/OUIT-hVS_9Y;
+331;thoracic-wall-sweep;Thoracic Wall Sweep;https://www.youtube.com/shorts/shHsC4ypuYY;
+332;clean-drop-drill;Clean Drop Drill;https://www.youtube.com/shorts/58MXoU3QdkA;
+333;leg-swing;Leg Swing;https://www.youtube.com/shorts/qsO0IJz7aUc;
+334;kneeling-weighted-shoulder-car;Kneeling Weighted Shoulder CAR;https://www.youtube.com/shorts/ItJS0xmf9ag;
+335;dumbbell-around-the-world;Dumbbell Around the World;https://www.youtube.com/shorts/KhGfrHouJiw;
+336;banded-pull-up;Banded Pull-Up;https://www.youtube.com/shorts/-bmJssQsR9k;
+337;dumbbell-standing-calf-raise;Dumbbell Standing Calf Raise;https://www.youtube.com/shorts/6_W7Brtvcz8;
+338;plank-hip-dips;Plank Hip Dips;https://www.youtube.com/shorts/rXtM6IJpdGE;
 ;squat-to-stand;Squat to Stand;https://www.youtube.com/shorts/9LxVm7AX5kQ;https://www.youtube.com/watch?v=rognkqgRrqM
-;ab-crunch-machine;Ab Crunch Machine;https://www.youtube.com/shorts/UBYu9L59hAc;
+;ab-crunch-machine;Ab Crunch Machine;https://www.youtube.com/shorts/UBYu9L59hAc;https://www.youtube.com/watch?v=tzRuMsvvLBQ
 ;rowing-machine;Rowing Machine;;https://www.youtube.com/watch?v=QJe4wwjcZbk
 ;stair-climber;Stair Climber;;https://www.youtube.com/watch?v=tRk7kI9gXHY
-;smith-machine-bench-press;Smith Machine Bench Press;;https://www.youtube.com/watch?v=JcU2L2D2QtQ
