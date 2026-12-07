@@ -237,3 +237,21 @@ Generados con un script (fórmula §5a de `CREO_CLASE.md`, IK de 2 huesos para p
 
 - **Broad Jump** (`broad-jump.svg`) — 7 frames, vista lateral mirando a la derecha: de pie detrás de la marca, carga con brazos atrás, despegue en extensión, vuelo con rodillas al pecho, aterrizaje amortiguado, stick y de pie en la llegada. Dos marcas naranjas en el piso indican salida y llegada. Dificultad: el desplazamiento horizontal ocupa casi todo el viewBox y con los brazos adelante el aterrizaje se salía por la derecha; hubo que acortar el salto (~95 px). Los brazos se definen por ángulo desde el hombro para que no queden plegados sobre la cabeza. Mejora: una flecha de trayectoria punteada daría la idea de distancia.
 - **90/90 Hip Switch with Lift** (`90-90-hip-switch-with-lift.svg`) — 6 frames, vista frontal sentado: 90/90 a la izquierda, lift de la pierna de atrás, rodillas arriba, 90/90 a la derecha, lift del otro lado y vuelta al centro. Una flecha naranja marca la pierna que se despega. Dificultad: en frontal las piernas en 90/90 quedan casi planas sobre el piso y el ángulo de 90° no se lee; la rotación interna del lift sólo se ve como un pie que sube. Mejora: una vista desde arriba o 3/4 mostraría las dos rodillas a 90° y la rotación real de cadera.
+
+### Banded 90/90 Hip Internal Rotation (`banded-90-90-hip-internal-rotation.svg`) — 2026-12-07
+
+- **Frames usados:** 6 — ida, pausa al final y vuelta.
+- **Dificultad:** la rotación interna de cadera no se ve de frente; se sugiere moviendo la rodilla hacia adentro y arriba contra la banda.
+- **Mejora pendiente / a revisar:** el pie de la pierna que trabaja se desplaza para simular el giro; una vista cenital podría leerse mejor.
+
+### Kettlebell Calf Raise (`kettlebell-calf-raise.svg`) — 2026-12-07
+
+- **Frames usados:** 6 — subida, pausa arriba y bajada.
+- **Dificultad:** el recorrido real es corto (14 px), depende de la flecha y del pie inclinado.
+- **Mejora pendiente / a revisar:** probar un escalón para exagerar el rango.
+
+### Barbell Lateral Hop (`barbell-lateral-hop.svg`) — 2026-12-07
+
+- **Frames usados:** 6 — ida y vuelta completas (carga, vuelo, aterrizaje).
+- **Dificultad:** la barra se dibuja de punta (disco) para que el salto lateral se vea de frente.
+- **Mejora pendiente / a revisar:** agregar un fotograma de despegue para suavizar el salto.

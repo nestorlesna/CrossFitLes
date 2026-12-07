@@ -21,7 +21,7 @@ Clase GOAT XX/XX/2026
 video clase URL (mm:ss)   <- opcional: sólo si la clase se sigue mirando un video de punta a punta
 
 Calentamiento
-
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en ejercicios.csv ni en ejercicios_nuevos.csv; [DUDA] = a confirmar)
 - 6 minutos de calentamiento
 
 Movilidad - 2 rondas todo 30 segundos
@@ -38,7 +38,7 @@ Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 
 
-Clase GOAT 07/12/2026 - OK
+Clase GOAT 07/12/2026
 (normalizada para CREO_CLASE.md; [NUEVO] = no está en ejercicios.csv ni en ejercicios_nuevos.csv; [DUDA] = a confirmar)
 
 Calentamiento
@@ -73,37 +73,6 @@ Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 
 
-Clase GOAT 07/12/2026
-
-Calentamiento
-
-- 6 minutos de calentamiento
-
-Movilidad - 2 rondas todo 30 segundos
- - 90/90 rotacion de cadera con banda pie izquierdo
- - 90/90 rotacion de cadera con banda pie derecho
- - abierto de piernas, me siento sobre un talon
- 
-Activacion 3 rondas todo 30 segundos
- - me pongo de punta de pie con pesa de 12.5 kg
- - estocada con pesa de 12.5 siempre con pie derecho
- - estocada con pesa de 12.5 siempre con pie izquierdo
- - good morning y sentadilla con pesa de 12.5
- 
-Fuerza 6 rondas cada 1.5 mintuos
- - sentadilla back, 3 repeticiones, 90 kg
- - sentadilla back, 2 repeticiones, 100 kg
- - sentadilla back, 2 repeticiones, 110 kg
- - sentadilla back, 1 repeticiones, 110 kg
- - sentadilla back, 1 repeticiones, 110 kg
- - sentadilla back, 1 repeticiones, 110 kg
-
-WOD , 2 series de 3 rondas de los 3 ejercicios, con 1.5 minutos de descanso entre la 1er y 2da serie
- - 15 wall ball 6kg
- - 20 saltos a la barra
- - 10 pies a la barra
-
-Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 
 Clase GOAT 21/11/2026
