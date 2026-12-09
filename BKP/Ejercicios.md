@@ -37,6 +37,42 @@ Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 ### TEMPLATE
 
 
+Clase GOAT 09/12/2026
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en la base; [DUDA] = a confirmar)
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 6 minutos mayor cantidad de vueltas
+ - 6 Half Kneeling Thoracic Rotation, rodilla izquierda en el suelo   (de costado a la pared, manos en la nuca, codo hacia la rodilla y giro de mirar la pared a darle la nuca)
+ - 6 Half Kneeling Thoracic Rotation, rodilla derecha en el suelo
+ - 6 Yoga Push-Up
+ - 6 Plate Squat to Overhead Press 10 kg   [NUEVO] mantenerse en sentadilla con un disco frente al pecho, empujarlo por encima de la cabeza hasta extender los brazos y volver al pecho
+
+Activacion 6 series de 1 minuto cada una, barra de 20 kg sin discos
+ - Serie 1: 2 Barbell Deadlift to Knee Height (agarre ancho) + 2 Snatch Grip Deadlift (desde la rodilla hasta la cadera) + 2 Snatch High Pull (desde la cadera)
+ - Serie 2: igual que la serie 1
+ - Serie 3: 6 Barbell High Hang Squat Snatch 20 kg   [NUEVO] barra colgando en la cadera con agarre ancho, llevarla por encima de la cabeza y recibirla en sentadilla
+ - Serie 4: 6 Barbell High Hang Squat Snatch 20 kg
+ - Serie 5: 6 Push Press Behind the Neck 20 kg (agarre ancho)
+ - Serie 6: 6 Push Press Behind the Neck 20 kg (agarre ancho)
+
+Fuerza 6 series cada 1.5 minutos
+ - Series 1 a 3: 2 Snatch Grip Deadlift + 2 Barbell Hang Squat Snatch + 2 Barbell Overhead Squat, 30 kg
+ - Series 4 a 6: 1 Snatch Grip Deadlift + 1 Barbell Hang Squat Snatch + 1 Barbell Overhead Squat, 40 kg
+ (Barbell Hang Squat Snatch   [NUEVO] igual que el High Hang pero la barra arranca a la altura de la rodilla)
+
+WOD 2 series de 3 rondas, 2 minutos de descanso entre series
+ WOD A (3 rondas)
+ - 10 Barbell Power Snatch 30 kg
+ - 14 Burpee Over the Bar
+ WOD B (3 rondas)
+ - 10 Barbell Power Clean 30 kg
+ - 14 Burpee Over the Bar
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
 
 Clase GOAT 07/12/2026
 (normalizada para CREO_CLASE.md; [NUEVO] = no está en ejercicios.csv ni en ejercicios_nuevos.csv; [DUDA] = a confirmar)

@@ -255,3 +255,21 @@ Generados con un script (fórmula §5a de `CREO_CLASE.md`, IK de 2 huesos para p
 - **Frames usados:** 6 — ida y vuelta completas (carga, vuelo, aterrizaje).
 - **Dificultad:** la barra se dibuja de punta (disco) para que el salto lateral se vea de frente.
 - **Mejora pendiente / a revisar:** agregar un fotograma de despegue para suavizar el salto.
+
+### Plate Squat to Overhead Press (`plate-squat-to-overhead-press.svg`) — 2026-12-09
+
+- **Frames usados:** 6 — subida y bajada del disco, con las piernas fijas en sentadilla.
+- **Dificultad:** de frente el disco tapa la cabeza en los fotogramas intermedios.
+- **Mejora pendiente / a revisar:** una vista lateral mostraría mejor la trayectoria del disco.
+
+### Barbell High Hang Squat Snatch (`barbell-high-hang-squat-snatch.svg`) — 2026-12-09
+
+- **Frames usados:** 8 — cadera, dip, extensión, tirón, caída, recepción, subida y bloqueo.
+- **Dificultad:** el agarre ancho es lo único que lo distingue del clean a simple vista.
+- **Mejora pendiente / a revisar:** un fotograma del giro de muñecas entre el tirón y la caída.
+
+### Barbell Hang Squat Snatch (`barbell-hang-squat-snatch.svg`) — 2026-12-09
+
+- **Frames usados:** 9 — igual que el high hang, sumando la posición a la altura de las rodillas.
+- **Dificultad:** la bisagra de cadera no se aprecia de frente, la barra queda superpuesta a las rodillas.
+- **Mejora pendiente / a revisar:** vista lateral.
