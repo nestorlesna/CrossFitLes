@@ -13,9 +13,6 @@
 ### COMO USAR
 
 
-
-
-
 ### TEMPLATE
 Clase GOAT XX/XX/2026
 video clase URL (mm:ss)   <- opcional: sólo si la clase se sigue mirando un video de punta a punta
@@ -35,6 +32,65 @@ WOD
 Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 ### TEMPLATE
+
+Clase GOAT 16/12/2026
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en la base; [DUDA] = a confirmar)
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 3 rondas
+ - 12 Leg Swing, pierna izquierda (variante lateral: agarrado del rack, la pierna se balancea hacia el costado)
+ - 12 Leg Swing, pierna derecha
+ - 12 World's Greatest Stretch (desde plancha alta, pie al lado de la mano, codo al piso y rotar llevando la mano arriba)
+ - 12 Kettlebell Good Morning 10 kg
+
+Activacion 10 minutos mayor cantidad de vueltas, todo concatenado sin parar (preparación para snatch), barra de 20 kg sin discos
+ - 5 Barbell Deadlift to Knee Height 20 kg
+ - 5 Snatch Grip Deadlift 20 kg
+ - 5 Snatch High Pull 20 kg (desde la rodilla)
+ - 5 Clean Drop Drill 20 kg (desde la cadera, sólo brazos, recibir en rack frontal en sentadilla)
+
+WOD 1 - escalera 10-9-8-...-1 de Barbell Power Clean con 5 Bodyweight Burpee después de cada escalón, barra 30 kg (cargados todos los escalones porque muchos no llegaron al último)
+ - 10 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 9 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 8 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 7 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 6 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 5 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 4 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 3 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 2 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 1 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+
+WOD 2 en pareja - 3 rondas, cada ejercicio en una ventana de 2 minutos (máquina: bike, row, bike según la ronda)
+ Ronda 1
+ - 200 m Kettlebell Farmer Carry (100 m cada uno)
+ - 30 m Burpee Broad Jump (15 m cada uno)
+ - 30 cal Assault Bike (15 cal cada uno)
+ Ronda 2
+ - 200 m Kettlebell Farmer Carry (100 m cada uno)
+ - 30 m Burpee Broad Jump (15 m cada uno)
+ - 30 cal Rowing (15 cal cada uno)
+ Ronda 3
+ - 200 m Kettlebell Farmer Carry (100 m cada uno)
+ - 30 m Burpee Broad Jump (15 m cada uno)
+ - 30 cal Assault Bike (15 cal cada uno)
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
+
 
 
 Clase GOAT 09/12/2026
