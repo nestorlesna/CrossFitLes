@@ -33,6 +33,50 @@ Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 ### TEMPLATE
 
+
+Clase GOAT 17/12/2026
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en la base; [DUDA] = a confirmar)
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 2 rondas, todo 30 segundos
+ - 30 seg Band External Rotation, brazo izquierdo   (banda fija en el rack, de costado al rack, codo pegado al cuerpo a 90° y palmas hacia arriba: llevar la mano desde adelante hacia el costado sin despegar el codo y volver al centro controlado)
+ - 30 seg Band External Rotation, brazo derecho
+ - 30 seg Cat-Cow
+ - 30 seg Yoga Push-Up
+
+Activacion 3 vueltas, cada ejercicio 30 segundos y 30 segundos de descanso al final de cada vuelta
+ - 30 seg Band Single-Arm Diagonal Raise, primer brazo   [NUEVO] banda bajo un pie y el otro extremo en la mano contraria, subir el brazo en diagonal bien controlado y bajar, video corto https://www.youtube.com/watch?v=I3juzX_duRI, video explicativo https://www.youtube.com/watch?v=zR1_7Ij7rEk
+ - 30 seg Band Single-Arm Diagonal Raise, otro brazo, con la banda bajo el otro pie
+ - 30 seg Plate Front Hold 5 kg   [NUEVO] disco con los brazos estirados frente al pecho, firme los 30 segundos, video corto https://www.youtube.com/watch?v=L64200UW17A, video explicativo https://www.youtube.com/watch?v=7Bg8_IPzTyo
+ - 30 seg de descanso
+
+WOD 1 - escalera de 10 rondas, mancuernas de 12.5 kg (cargadas todas las rondas porque muchos no llegan al final)
+ - Dumbbell Bench Press: 10-9-8-7-6-5-4-3-2-1   (acostado boca arriba en el suelo, floor press)
+ - Dumbbell Front Rack Lunge: 2-4-6-8-10-12-14-16-18-20   (paso adelante, rodilla al suelo o casi, y volver a estar parado)
+ - V-Up: 6 en cada ronda
+
+WOD 2 - 3 rondas de 2:30 minutos con 1:30 de descanso; mismos ejercicios que cambian de orden y cantidad
+ Ronda 1
+ - 21 Weighted Sit-Up 10 kg   (el disco va desde arriba de la cabeza hasta más allá de los pies)
+ - 15 Alternating Single Arm Dumbbell Power Snatch 15 kg
+ - a completar los 2:30 (≈20) Goblet Squat 15 kg   (front squat con 1 mancuerna)
+ - 1:30 de descanso
+ Ronda 2
+ - 21 Goblet Squat 15 kg
+ - 15 Weighted Sit-Up 10 kg
+ - a completar (≈20) Alternating Single Arm Dumbbell Power Snatch 15 kg
+ - 1:30 de descanso
+ Ronda 3
+ - 21 Alternating Single Arm Dumbbell Power Snatch 15 kg
+ - 15 Goblet Squat 15 kg
+ - a completar (≈20) Weighted Sit-Up 10 kg
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
+
 Clase GOAT 16/12/2026
 (normalizada para CREO_CLASE.md; [NUEVO] = no está en la base; [DUDA] = a confirmar)
 

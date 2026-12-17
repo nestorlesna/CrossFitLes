@@ -273,3 +273,21 @@ Generados con un script (fórmula §5a de `CREO_CLASE.md`, IK de 2 huesos para p
 - **Frames usados:** 9 — igual que el high hang, sumando la posición a la altura de las rodillas.
 - **Dificultad:** la bisagra de cadera no se aprecia de frente, la barra queda superpuesta a las rodillas.
 - **Mejora pendiente / a revisar:** vista lateral.
+
+### Band Single-Arm Diagonal Raise (`band-single-arm-diagonal-raise.svg`) — 2026-12-17
+
+- **Frames usados:** 6 — mano en la cadera opuesta, cruce, altura del hombro, arriba y afuera, y la vuelta.
+- **Dificultad:** de frente no se ve la rotación del brazo (el pulgar que gira hacia atrás al subir); la banda sale del pie contrario para que se note que cruza el cuerpo.
+- **Mejora pendiente / a revisar:** una vista en 3/4 mostraría mejor la diagonal y la rotación del hombro.
+
+### Plate Front Hold (`plate-front-hold.svg`) — 2026-12-17
+
+- **Frames usados:** 6 — subida, 3 fotogramas de sostén (HOLD / 15 s / 30 s) y bajada.
+- **Dificultad:** en un isométrico la figura no se mueve; los textos del contador indican que se sostiene en vez de repetir el mismo fotograma.
+- **Mejora pendiente / a revisar:** el disco de canto se ve como un rectángulo; una vista en 3/4 lo mostraría redondo.
+
+### Goblet Squat (`goblet-squat.svg`) — 2026-12-17
+
+- **Frames usados:** 6 — de pie, bajada, media, abajo, subida y de pie.
+- **Dificultad:** el ejercicio usaba el SVG de Goblet Squat Hold Press (con el press); se dibujó uno propio, de perfil, con la mancuerna vertical al pecho.
+- **Mejora pendiente / a revisar:** los codos entre las rodillas al llegar abajo se aprecian poco de perfil.
