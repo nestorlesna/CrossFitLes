@@ -13,15 +13,12 @@
 ### COMO USAR
 
 
-
-
-
 ### TEMPLATE
 Clase GOAT XX/XX/2026
 video clase URL (mm:ss)   <- opcional: sólo si la clase se sigue mirando un video de punta a punta
 
 Calentamiento
-
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en ejercicios.csv ni en ejercicios_nuevos.csv; [DUDA] = a confirmar)
 - 6 minutos de calentamiento
 
 Movilidad - 2 rondas todo 30 segundos
@@ -37,38 +34,181 @@ Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 ### TEMPLATE
 
 
+Clase GOAT 17/12/2026
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en la base; [DUDA] = a confirmar)
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 2 rondas, todo 30 segundos
+ - 30 seg Band External Rotation, brazo izquierdo   (banda fija en el rack, de costado al rack, codo pegado al cuerpo a 90° y palmas hacia arriba: llevar la mano desde adelante hacia el costado sin despegar el codo y volver al centro controlado)
+ - 30 seg Band External Rotation, brazo derecho
+ - 30 seg Cat-Cow
+ - 30 seg Yoga Push-Up
+
+Activacion 3 vueltas, cada ejercicio 30 segundos y 30 segundos de descanso al final de cada vuelta
+ - 30 seg Band Single-Arm Diagonal Raise, primer brazo   [NUEVO] banda bajo un pie y el otro extremo en la mano contraria, subir el brazo en diagonal bien controlado y bajar, video corto https://www.youtube.com/watch?v=I3juzX_duRI, video explicativo https://www.youtube.com/watch?v=zR1_7Ij7rEk
+ - 30 seg Band Single-Arm Diagonal Raise, otro brazo, con la banda bajo el otro pie
+ - 30 seg Plate Front Hold 5 kg   [NUEVO] disco con los brazos estirados frente al pecho, firme los 30 segundos, video corto https://www.youtube.com/watch?v=L64200UW17A, video explicativo https://www.youtube.com/watch?v=7Bg8_IPzTyo
+ - 30 seg de descanso
+
+WOD 1 - escalera de 10 rondas, mancuernas de 12.5 kg (cargadas todas las rondas porque muchos no llegan al final)
+ - Dumbbell Bench Press: 10-9-8-7-6-5-4-3-2-1   (acostado boca arriba en el suelo, floor press)
+ - Dumbbell Front Rack Lunge: 2-4-6-8-10-12-14-16-18-20   (paso adelante, rodilla al suelo o casi, y volver a estar parado)
+ - V-Up: 6 en cada ronda
+
+WOD 2 - 3 rondas de 2:30 minutos con 1:30 de descanso; mismos ejercicios que cambian de orden y cantidad
+ Ronda 1
+ - 21 Weighted Sit-Up 10 kg   (el disco va desde arriba de la cabeza hasta más allá de los pies)
+ - 15 Alternating Single Arm Dumbbell Power Snatch 15 kg
+ - a completar los 2:30 (≈20) Goblet Squat 15 kg   (front squat con 1 mancuerna)
+ - 1:30 de descanso
+ Ronda 2
+ - 21 Goblet Squat 15 kg
+ - 15 Weighted Sit-Up 10 kg
+ - a completar (≈20) Alternating Single Arm Dumbbell Power Snatch 15 kg
+ - 1:30 de descanso
+ Ronda 3
+ - 21 Alternating Single Arm Dumbbell Power Snatch 15 kg
+ - 15 Goblet Squat 15 kg
+ - a completar (≈20) Weighted Sit-Up 10 kg
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
+
+Clase GOAT 16/12/2026
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en la base; [DUDA] = a confirmar)
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 3 rondas
+ - 12 Leg Swing, pierna izquierda (variante lateral: agarrado del rack, la pierna se balancea hacia el costado)
+ - 12 Leg Swing, pierna derecha
+ - 12 World's Greatest Stretch (desde plancha alta, pie al lado de la mano, codo al piso y rotar llevando la mano arriba)
+ - 12 Kettlebell Good Morning 10 kg
+
+Activacion 10 minutos mayor cantidad de vueltas, todo concatenado sin parar (preparación para snatch), barra de 20 kg sin discos
+ - 5 Barbell Deadlift to Knee Height 20 kg
+ - 5 Snatch Grip Deadlift 20 kg
+ - 5 Snatch High Pull 20 kg (desde la rodilla)
+ - 5 Clean Drop Drill 20 kg (desde la cadera, sólo brazos, recibir en rack frontal en sentadilla)
+
+WOD 1 - escalera 10-9-8-...-1 de Barbell Power Clean con 5 Bodyweight Burpee después de cada escalón, barra 30 kg (cargados todos los escalones porque muchos no llegaron al último)
+ - 10 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 9 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 8 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 7 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 6 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 5 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 4 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 3 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 2 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+ - 1 Barbell Power Clean 30 kg
+ - 5 Bodyweight Burpee
+
+WOD 2 en pareja - 3 rondas, cada ejercicio en una ventana de 2 minutos (máquina: bike, row, bike según la ronda)
+ Ronda 1
+ - 200 m Kettlebell Farmer Carry (100 m cada uno)
+ - 30 m Burpee Broad Jump (15 m cada uno)
+ - 30 cal Assault Bike (15 cal cada uno)
+ Ronda 2
+ - 200 m Kettlebell Farmer Carry (100 m cada uno)
+ - 30 m Burpee Broad Jump (15 m cada uno)
+ - 30 cal Rowing (15 cal cada uno)
+ Ronda 3
+ - 200 m Kettlebell Farmer Carry (100 m cada uno)
+ - 30 m Burpee Broad Jump (15 m cada uno)
+ - 30 cal Assault Bike (15 cal cada uno)
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
+
+
+
+Clase GOAT 09/12/2026
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en la base; [DUDA] = a confirmar)
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 6 minutos mayor cantidad de vueltas
+ - 6 Half Kneeling Thoracic Rotation, rodilla izquierda en el suelo   (de costado a la pared, manos en la nuca, codo hacia la rodilla y giro de mirar la pared a darle la nuca)
+ - 6 Half Kneeling Thoracic Rotation, rodilla derecha en el suelo
+ - 6 Yoga Push-Up
+ - 6 Plate Squat to Overhead Press 10 kg   [NUEVO] mantenerse en sentadilla con un disco frente al pecho, empujarlo por encima de la cabeza hasta extender los brazos y volver al pecho
+
+Activacion 6 series de 1 minuto cada una, barra de 20 kg sin discos
+ - Serie 1: 2 Barbell Deadlift to Knee Height (agarre ancho) + 2 Snatch Grip Deadlift (desde la rodilla hasta la cadera) + 2 Snatch High Pull (desde la cadera)
+ - Serie 2: igual que la serie 1
+ - Serie 3: 6 Barbell High Hang Squat Snatch 20 kg   [NUEVO] barra colgando en la cadera con agarre ancho, llevarla por encima de la cabeza y recibirla en sentadilla
+ - Serie 4: 6 Barbell High Hang Squat Snatch 20 kg
+ - Serie 5: 6 Push Press Behind the Neck 20 kg (agarre ancho)
+ - Serie 6: 6 Push Press Behind the Neck 20 kg (agarre ancho)
+
+Fuerza 6 series cada 1.5 minutos
+ - Series 1 a 3: 2 Snatch Grip Deadlift + 2 Barbell Hang Squat Snatch + 2 Barbell Overhead Squat, 30 kg
+ - Series 4 a 6: 1 Snatch Grip Deadlift + 1 Barbell Hang Squat Snatch + 1 Barbell Overhead Squat, 40 kg
+ (Barbell Hang Squat Snatch   [NUEVO] igual que el High Hang pero la barra arranca a la altura de la rodilla)
+
+WOD 2 series de 3 rondas, 2 minutos de descanso entre series
+ WOD A (3 rondas)
+ - 10 Barbell Power Snatch 30 kg
+ - 14 Burpee Over the Bar
+ WOD B (3 rondas)
+ - 10 Barbell Power Clean 30 kg
+ - 14 Burpee Over the Bar
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
 
 Clase GOAT 07/12/2026
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en ejercicios.csv ni en ejercicios_nuevos.csv; [DUDA] = a confirmar)
 
 Calentamiento
 
 - 6 minutos de calentamiento
 
 Movilidad - 2 rondas todo 30 segundos
- - 90/90 rotacion de cadera con banda pie izquierdo
- - 90/90 rotacion de cadera con banda pie derecho
- - abierto de piernas, me siento sobre un talon
- 
-Activacion 3 rondas todo 30 segundos
- - me pongo de punta de pie con pesa de 12.5 kg
- - estocada con pesa de 12.5 siempre con pie derecho
- - estocada con pesa de 12.5 siempre con pie izquierdo
- - good morning y sentadilla con pesa de 12.5
- 
-Fuerza 6 rondas cada 1.5 mintuos
- - sentadilla back, 3 repeticiones, 90 kg
- - sentadilla back, 2 repeticiones, 100 kg
- - sentadilla back, 2 repeticiones, 110 kg
- - sentadilla back, 1 repeticiones, 110 kg
- - sentadilla back, 1 repeticiones, 110 kg
- - sentadilla back, 1 repeticiones, 110 kg
+ - 30 seg Banded 90/90 Hip Internal Rotation, pierna izquierda   [NUEVO] sentado en 90/90, banda fijada al rack y tensa alrededor de la rodilla; llevar la rodilla hacia adentro (rotación interna de cadera) contra la tensión de la banda, siempre la misma rodilla
+ - 30 seg Banded 90/90 Hip Internal Rotation, pierna derecha
+ - 30 seg Cossack Squat, "abierto de piernas, me siento sobre un talón"
 
-WOD , 2 series de 3 rondas de los 3 ejercicios, con 1.5 minutos de descanso entre la 1er y 2da serie
- - 15 wall ball 6kg
- - 20 saltos a la barra
- - 10 pies a la barra
+Activacion 3 rondas todo 30 segundos
+ - 30 seg Kettlebell Calf Raise 12.5 kg   [NUEVO] de pie con la kettlebell, subir a punta de pie y bajar con control ("me pongo de punta de pie")
+ - 30 seg Weighted Lunge 12.5 kg, siempre pierna derecha adelante
+ - 30 seg Weighted Lunge 12.5 kg, siempre pierna izquierda adelante
+ - 30 seg Kettlebell Good Morning to Squat 12.5 kg
+
+Fuerza 6 rondas cada 1.5 minutos (E2MOM, ventana 90 s)
+ - 3 Barbell Back Squat 90 kg
+ - 2 Barbell Back Squat 100 kg
+ - 2 Barbell Back Squat 110 kg
+ - 1 Barbell Back Squat 110 kg
+ - 1 Barbell Back Squat 110 kg
+ - 1 Barbell Back Squat 110 kg
+
+WOD 2 series de 3 rondas, 1.5 minutos de descanso entre series (cargar el circuito una vez: 2 secciones WOD A / WOD B de 3 rondas, o una de 6 rondas con el descanso en coach_notes)
+ - 15 Wall Ball Shot 6 kg
+ - 20 Barbell Lateral Hop   [NUEVO] saltos laterales con los dos pies de un lado al otro de la barra olímpica en el piso (cada cruce = 1 rep); el profesor lo llama "saltos a la barra" (alias: Lateral Bar Hop)
+ - 10 Hanging Toes to Bar
 
 Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
+
+
 
 
 Clase GOAT 21/11/2026

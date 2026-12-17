@@ -237,3 +237,57 @@ Generados con un script (fórmula §5a de `CREO_CLASE.md`, IK de 2 huesos para p
 
 - **Broad Jump** (`broad-jump.svg`) — 7 frames, vista lateral mirando a la derecha: de pie detrás de la marca, carga con brazos atrás, despegue en extensión, vuelo con rodillas al pecho, aterrizaje amortiguado, stick y de pie en la llegada. Dos marcas naranjas en el piso indican salida y llegada. Dificultad: el desplazamiento horizontal ocupa casi todo el viewBox y con los brazos adelante el aterrizaje se salía por la derecha; hubo que acortar el salto (~95 px). Los brazos se definen por ángulo desde el hombro para que no queden plegados sobre la cabeza. Mejora: una flecha de trayectoria punteada daría la idea de distancia.
 - **90/90 Hip Switch with Lift** (`90-90-hip-switch-with-lift.svg`) — 6 frames, vista frontal sentado: 90/90 a la izquierda, lift de la pierna de atrás, rodillas arriba, 90/90 a la derecha, lift del otro lado y vuelta al centro. Una flecha naranja marca la pierna que se despega. Dificultad: en frontal las piernas en 90/90 quedan casi planas sobre el piso y el ángulo de 90° no se lee; la rotación interna del lift sólo se ve como un pie que sube. Mejora: una vista desde arriba o 3/4 mostraría las dos rodillas a 90° y la rotación real de cadera.
+
+### Banded 90/90 Hip Internal Rotation (`banded-90-90-hip-internal-rotation.svg`) — 2026-12-07
+
+- **Frames usados:** 6 — ida, pausa al final y vuelta.
+- **Dificultad:** la rotación interna de cadera no se ve de frente; se sugiere moviendo la rodilla hacia adentro y arriba contra la banda.
+- **Mejora pendiente / a revisar:** el pie de la pierna que trabaja se desplaza para simular el giro; una vista cenital podría leerse mejor.
+
+### Kettlebell Calf Raise (`kettlebell-calf-raise.svg`) — 2026-12-07
+
+- **Frames usados:** 6 — subida, pausa arriba y bajada.
+- **Dificultad:** el recorrido real es corto (14 px), depende de la flecha y del pie inclinado.
+- **Mejora pendiente / a revisar:** probar un escalón para exagerar el rango.
+
+### Barbell Lateral Hop (`barbell-lateral-hop.svg`) — 2026-12-07
+
+- **Frames usados:** 6 — ida y vuelta completas (carga, vuelo, aterrizaje).
+- **Dificultad:** la barra se dibuja de punta (disco) para que el salto lateral se vea de frente.
+- **Mejora pendiente / a revisar:** agregar un fotograma de despegue para suavizar el salto.
+
+### Plate Squat to Overhead Press (`plate-squat-to-overhead-press.svg`) — 2026-12-09
+
+- **Frames usados:** 6 — subida y bajada del disco, con las piernas fijas en sentadilla.
+- **Dificultad:** de frente el disco tapa la cabeza en los fotogramas intermedios.
+- **Mejora pendiente / a revisar:** una vista lateral mostraría mejor la trayectoria del disco.
+
+### Barbell High Hang Squat Snatch (`barbell-high-hang-squat-snatch.svg`) — 2026-12-09
+
+- **Frames usados:** 8 — cadera, dip, extensión, tirón, caída, recepción, subida y bloqueo.
+- **Dificultad:** el agarre ancho es lo único que lo distingue del clean a simple vista.
+- **Mejora pendiente / a revisar:** un fotograma del giro de muñecas entre el tirón y la caída.
+
+### Barbell Hang Squat Snatch (`barbell-hang-squat-snatch.svg`) — 2026-12-09
+
+- **Frames usados:** 9 — igual que el high hang, sumando la posición a la altura de las rodillas.
+- **Dificultad:** la bisagra de cadera no se aprecia de frente, la barra queda superpuesta a las rodillas.
+- **Mejora pendiente / a revisar:** vista lateral.
+
+### Band Single-Arm Diagonal Raise (`band-single-arm-diagonal-raise.svg`) — 2026-12-17
+
+- **Frames usados:** 6 — mano en la cadera opuesta, cruce, altura del hombro, arriba y afuera, y la vuelta.
+- **Dificultad:** de frente no se ve la rotación del brazo (el pulgar que gira hacia atrás al subir); la banda sale del pie contrario para que se note que cruza el cuerpo.
+- **Mejora pendiente / a revisar:** una vista en 3/4 mostraría mejor la diagonal y la rotación del hombro.
+
+### Plate Front Hold (`plate-front-hold.svg`) — 2026-12-17
+
+- **Frames usados:** 6 — subida, 3 fotogramas de sostén (HOLD / 15 s / 30 s) y bajada.
+- **Dificultad:** en un isométrico la figura no se mueve; los textos del contador indican que se sostiene en vez de repetir el mismo fotograma.
+- **Mejora pendiente / a revisar:** el disco de canto se ve como un rectángulo; una vista en 3/4 lo mostraría redondo.
+
+### Goblet Squat (`goblet-squat.svg`) — 2026-12-17
+
+- **Frames usados:** 6 — de pie, bajada, media, abajo, subida y de pie.
+- **Dificultad:** el ejercicio usaba el SVG de Goblet Squat Hold Press (con el press); se dibujó uno propio, de perfil, con la mancuerna vertical al pecho.
+- **Mejora pendiente / a revisar:** los codos entre las rodillas al llegar abajo se aprecian poco de perfil.
