@@ -15,6 +15,8 @@ import {
   Play,
   Flame,
   Trash2,
+  Share2,
+  Loader2,
 } from 'lucide-react';
 import { toast } from 'sonner';
 import { Header } from '../../components/layout/Header';
@@ -29,6 +31,7 @@ import { ClassTemplateWithSections } from '../../models/ClassTemplate';
 import { formatDate } from '../../utils/formatters';
 import { getSectionResults } from '../../utils/sessionSections';
 import { getImageDisplayUrl } from '../../services/mediaService';
+import { prepareSessionShare, shareSession, SessionShareData } from '../../services/sessionShareService';
 
 function ExerciseImage({ 
   imagePath, 
@@ -80,6 +83,18 @@ export function SessionDetailPage() {
   const [showDeleteConfirm2, setShowDeleteConfirm2] = useState(false);
   const [deleting, setDeleting] = useState(false);
 
+  // Compartir en redes: tarjeta PNG generada en el dispositivo
+  const [shareData, setShareData] = useState<SessionShareData | null>(null);
+  const [preparingShare, setPreparingShare] = useState(false);
+  const [sharing, setSharing] = useState(false);
+
+  // Liberar la URL de la vista previa al cerrar o salir
+  useEffect(() => {
+    return () => {
+      if (shareData) URL.revokeObjectURL(shareData.previewUrl);
+    };
+  }, [shareData]);
+
   const loadData = useCallback(async () => {
     if (!id) return;
     setLoading(true);
@@ -106,6 +121,35 @@ export function SessionDetailPage() {
   useEffect(() => {
     loadData();
   }, [loadData]);
+
+  async function handleOpenShare() {
+    if (!session) return;
+    setPreparingShare(true);
+    try {
+      setShareData(await prepareSessionShare(session));
+    } catch {
+      toast.error('No se pudo generar la imagen');
+    } finally {
+      setPreparingShare(false);
+    }
+  }
+
+  async function handleShare() {
+    if (!shareData) return;
+    setSharing(true);
+    try {
+      const { outcome, copied } = await shareSession(shareData);
+      if (outcome === 'downloaded') {
+        toast.success(copied ? 'Imagen descargada y texto copiado' : 'Imagen descargada');
+      } else if (outcome === 'shared' && copied) {
+        toast.success('Texto copiado: pegalo en tu publicación si la red no lo muestra');
+      }
+    } catch {
+      toast.error('No se pudo compartir');
+    } finally {
+      setSharing(false);
+    }
+  }
 
   // Eliminar sesión (borrado físico con doble confirmación)
   async function handleDeleteSession() {
@@ -235,6 +279,18 @@ export function SessionDetailPage() {
             </div>
           </div>
         </div>
+
+        {/* ── Compartir en redes ── */}
+        {session.status === 'completed' && (
+          <button
+            onClick={handleOpenShare}
+            disabled={preparingShare}
+            className="w-full flex items-center justify-center gap-2 py-3.5 rounded-2xl bg-primary-500 hover:bg-primary-600 disabled:opacity-60 text-white font-bold transition-colors"
+          >
+            {preparingShare ? <Loader2 size={18} className="animate-spin" /> : <Share2 size={18} />}
+            Compartir entrenamiento
+          </button>
+        )}
 
         {/* ── Notas Finales ── */}
         {session.final_notes && (
@@ -600,6 +656,39 @@ export function SessionDetailPage() {
             </button>
           </div>
         </div>
+      </Modal>
+
+      {/* Vista previa de la tarjeta para compartir */}
+      <Modal
+        isOpen={shareData !== null}
+        onClose={() => setShareData(null)}
+        title="Compartir entrenamiento"
+        size="md"
+      >
+        {shareData && (
+          <div className="flex flex-col gap-4">
+            <img
+              src={shareData.previewUrl}
+              alt="Tarjeta del entrenamiento"
+              className="w-full rounded-2xl border border-gray-800"
+            />
+            <p className="text-xs text-gray-400 whitespace-pre-line bg-gray-950 border border-gray-800 rounded-xl p-3">
+              {shareData.text}
+            </p>
+            <p className="text-[11px] text-gray-500 leading-relaxed">
+              Elegí la red en el menú de tu teléfono. El texto se copia solo: en Instagram pegalo
+              como descripción.
+            </p>
+            <button
+              onClick={handleShare}
+              disabled={sharing}
+              className="w-full flex items-center justify-center gap-2 py-3.5 rounded-2xl bg-primary-500 hover:bg-primary-600 disabled:opacity-60 text-white font-bold transition-colors"
+            >
+              {sharing ? <Loader2 size={18} className="animate-spin" /> : <Share2 size={18} />}
+              Compartir
+            </button>
+          </div>
+        )}
       </Modal>
     </>
   );
