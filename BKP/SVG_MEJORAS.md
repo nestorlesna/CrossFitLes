@@ -291,3 +291,9 @@ Generados con un script (fórmula §5a de `CREO_CLASE.md`, IK de 2 huesos para p
 - **Frames usados:** 6 — de pie, bajada, media, abajo, subida y de pie.
 - **Dificultad:** el ejercicio usaba el SVG de Goblet Squat Hold Press (con el press); se dibujó uno propio, de perfil, con la mancuerna vertical al pecho.
 - **Mejora pendiente / a revisar:** los codos entre las rodillas al llegar abajo se aprecian poco de perfil.
+
+### Lote de 324 ejercicios de máquinas, polea y barra (CSV de videos, códigos M* y D*) — 2026-12-17
+
+- **Frames usados:** 6 (8 en los movimientos de varias fases y en el cardio cíclico: cinta, bicicleta, elíptica, ergómetro de brazos, cargada y press, arranque a un brazo, sentadilla con salto).
+- **Dificultad:** por la cantidad, no se dibujaron a mano uno por uno: se generaron con un script propio (stick figure con cinemática inversa, vista lateral o frontal) a partir de ~45 patrones de movimiento (press, jalón, remo, curl, extensión de tríceps, sentadilla, prensa, gemelos, aperturas, rotaciones, etc.) con la máquina, la polea o la barra dibujadas. Las aperturas acostadas se ven como un press con brazos rectos (de perfil el brazo abierto queda en escorzo), y los ejercicios de rotación de hombro, laterales y aperturas de pie se hicieron de frente.
+- **Mejora pendiente / a revisar:** varias variantes del mismo patrón comparten dibujo (p. ej. agarre prono/supino/neutro, barra recta/soga/manija en V se distinguen sólo por el nombre); la hiperextensión a 45° y las variantes sobre pelota de estabilidad quedaron esquemáticas. Si alguno se usa mucho en clases, conviene rehacerlo a mano.
