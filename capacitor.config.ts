@@ -6,6 +6,13 @@ const config: CapacitorConfig = {
   webDir: 'dist',
   // Configuración del plugin SQLite
   plugins: {
+    // Android 15+ dibuja la app de borde a borde: el contenido usa env(safe-area-inset-*)
+    // (viewport-fit=cover en index.html). DARK = íconos claros sobre fondo oscuro.
+    SystemBars: {
+      insetsHandling: 'css',
+      initialViewportFitValueHint: 'cover',
+      style: 'DARK',
+    },
     CapacitorSQLite: {
       iosDatabaseLocation: 'Library/CapacitorDatabase',
       iosIsEncryption: false,
