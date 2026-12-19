@@ -33,6 +33,48 @@ Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 ### TEMPLATE
 
+Clase GOAT 18/12/2026
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en la base; [DUDA] = a confirmar)
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 3 rondas, todo 30 segundos
+ - 30 seg 90/90 Hip Rotation
+ - 30 seg Half Kneeling Plate Thoracic Rotation 5 kg   [NUEVO] una rodilla en el suelo y la otra pierna adelante en 90°, disco de 5 kg al frente con los brazos, girar el torso hacia el lado de la rodilla levantada y volver; se alterna la rodilla de apoyo (variante con carga de Half Kneeling Thoracic Rotation)
+ - 30 seg Plate Squat to Overhead Press   (mantenerse en sentadilla y llevar el disco desde el pecho por encima de la cabeza)
+
+Activacion - mayor cantidad de vueltas en 5 minutos (≈3 vueltas), barra de 20 kg sin discos, todo con agarre ancho
+ - 9 Barbell Power Snatch 20 kg   (desde media pierna, de un tirón pasando rodilla y cadera hasta arriba de la cabeza)
+ - 6 Push Press Behind the Neck 20 kg   (agarre ancho)
+ - 3 Barbell Overhead Squat 20 kg   (agarre ancho)
+
+Fuerza - 5 series cada 2 minutos (E2MOM); series 1 y 2: 2 reps de cada ejercicio con 30 kg; series 3, 4 y 5: complex (sin soltar la barra entre ejercicios) de 1 rep de cada uno con 35 kg
+ Series 1 y 2 (30 kg)
+ - 2 Barbell Power Snatch 30 kg   (desde el suelo)
+ - 2 Barbell Hang Squat Snatch 30 kg   (desde la rodilla, subir lento hasta la cadera y de ahí tirón, meterse abajo y recibir en sentadilla)
+ - 2 Barbell Hang Power Snatch 30 kg + 2 Barbell Overhead Squat 30 kg   (desde la rodilla de un tirón arriba de la cabeza y luego la sentadilla)
+ Series 3, 4 y 5 (35 kg, complex)
+ - 1 Barbell Power Snatch 35 kg
+ - 1 Barbell Hang Squat Snatch 35 kg
+ - 1 Barbell Hang Power Snatch 35 kg + 1 Barbell Overhead Squat 35 kg
+
+WOD - por minuto, 3 vueltas de 4 minutos (12 minutos): minuto 1 shuttle run, minutos 2 y 3 escalera de burpees + clean and jerk que continúa en la vuelta siguiente donde quedó, minuto 4 descanso. Barra de 20 kg. Cargado como se terminó haciendo
+ Ronda 1
+ - Minuto 1: 20 Shuttle Run   (20 tramos entre 2 paredes a 10 m tocando el piso)
+ - Minutos 2 y 3: 1 Bodyweight Burpee, 1 Barbell Clean and Jerk 20 kg, 2 Bodyweight Burpee, 2 Barbell Clean and Jerk 20 kg, 3 Bodyweight Burpee, 3 Barbell Clean and Jerk 20 kg, 4 Bodyweight Burpee, 4 Barbell Clean and Jerk 20 kg
+ - Minuto 4: descanso
+ Ronda 2
+ - Minuto 5: 20 Shuttle Run
+ - Minutos 6 y 7: 5 Bodyweight Burpee, 5 Barbell Clean and Jerk 20 kg, 6 Bodyweight Burpee, 6 Barbell Clean and Jerk 20 kg
+ - Minuto 8: descanso
+ Ronda 3
+ - Minuto 9: 20 Shuttle Run
+ - Minutos 10 y 11: 7 Bodyweight Burpee, 7 Barbell Clean and Jerk 20 kg, 8 Bodyweight Burpee, 8 Barbell Clean and Jerk 20 kg   (el máximo fue 7-7; el 8-8 queda cargado por si se llega)
+ - Minuto 12: descanso
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 Clase GOAT 17/12/2026
 (normalizada para CREO_CLASE.md; [NUEVO] = no está en la base; [DUDA] = a confirmar)
