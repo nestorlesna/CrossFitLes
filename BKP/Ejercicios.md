@@ -33,8 +33,43 @@ Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 ### TEMPLATE
 
+Clase GOAT 21/12/2026
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 2 rondas, todo 30 segundos
+ - 30 seg Yoga Push-Up
+ - 30 seg Band Alternating Pass Through   (banda estirada entre las manos frente al cuerpo: pasa a la espalda primero una mano y después la otra, y vuelve al frente igual, sin hacer círculo; la última mano que pasó atrás es la primera que vuelve)
+ - 30 seg Bent-Over Dumbbell Shoulder Complex 10 kg   [NUEVO] 2 mancuernas de 10 kg, parado con el torso un poco inclinado hacia adelante, 1 rep de cada movimiento en cadena: 1) abrir los dos brazos hacia los costados (vuelo posterior), 2) llevar las mancuernas por encima de la cabeza, 3) con los codos pegados al cuerpo llevar las mancuernas hacia atrás (kickback de tríceps)
+ - 30 seg Plank Shoulder Taps   (en plancha alta, tocar un hombro y luego el otro)
+
+Activacion - 6 rondas, 40 segundos de ejercicio y 20 de descanso
+ - 40 seg Dead Hang   [NUEVO] colgado de la barra del rack con los brazos estirados, quieto
+ - 20 seg de descanso
+ - 40 seg Dumbbell Zottman Curl 10 kg   [NUEVO] 2 mancuernas de 10 kg, parado: curl de bíceps con palmas hacia arriba, arriba girar las muñecas para que las palmas queden hacia abajo y bajar controlado
+ - 20 seg de descanso
+
+Fuerza - 6 series cada 2 minutos (E2MOM); barra en el rack, tomarla en front rack sobre los hombros, con impulso de piernas llevarla arriba de la cabeza y meterse abajo en tijera
+ - 3 Barbell Split Jerk 30 kg   [NUEVO] desde front rack: dip de piernas, empuje explosivo y recepción con los brazos bloqueados arriba de la cabeza y las piernas en tijera (una adelante y otra atrás), luego juntar los pies
+ - 3 Barbell Split Jerk 30 kg
+ - 2 Barbell Split Jerk 30 kg
+ - 2 Barbell Split Jerk 30 kg
+ - 1 Barbell Split Jerk 35 kg
+ - 1 Barbell Split Jerk 35 kg
+
+WOD - a completar en 12 minutos (For Time, cap 12 min)
+ - 40 Dumbbell Deadlift 12.5 kg   (2 mancuernas de 12.5 kg)
+ - 30 Hanging Toes to Bar   (escalable a rodillas al pecho)
+ - 20 Dumbbell Deadlift 15 kg   (2 mancuernas de 15 kg)
+ - 20 Ring Row   (colgado de las anillas, pies adelante apoyados en el suelo, cuerpo a ≈45°; tirar con brazos y hombros hasta llevar el pecho a las anillas sin despegar los pies; variante con barra baja en el rack = Barbell Inverted Row)
+ - 10 Dumbbell Deadlift 20 kg   (2 mancuernas de 20 kg)
+ - 10 Wall Walk   (desde boca abajo, caminar con los pies hacia atrás subiendo por la pared)
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
 Clase GOAT 18/12/2026
-(normalizada para CREO_CLASE.md; [NUEVO] = no está en la base; [DUDA] = a confirmar)
 
 Calentamiento
 

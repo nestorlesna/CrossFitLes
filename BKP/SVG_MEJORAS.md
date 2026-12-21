@@ -303,3 +303,27 @@ Generados con un script (fórmula §5a de `CREO_CLASE.md`, IK de 2 huesos para p
 - **Frames usados:** 8 — 4 por lado (centro con el disco al frente, medio giro, giro máximo hacia la rodilla levantada, vuelta) y un cartel "CAMBIO" al alternar la rodilla de apoyo.
 - **Dificultad:** de perfil la rotación sobre el eje vertical no se ve; se sugiere con los hombros que se abren y el disco que se desplaza hacia la rodilla de adelante y se ve más redondo (elipse que se ensancha). El cambio de rodilla de apoyo de perfil es casi idéntico, se distingue sólo por qué pierna queda adelante en color.
 - **Mejora pendiente / a revisar:** una vista desde arriba o de frente mostraría mejor el giro del torso y del disco.
+
+### Bent-Over Dumbbell Shoulder Complex (`bent-over-dumbbell-shoulder-complex.svg`) — 2026-12-21
+
+- **Frames usados:** 7 — posición inicial (brazos colgando) intercalada entre cada movimiento: 1 vuelo, 2 arriba (en la línea del torso), 3 kickback; con cartel numerado en cada parte.
+- **Dificultad:** de perfil el vuelo posterior (brazos hacia los costados) no se ve: el brazo queda en escorzo y se sugiere sólo con el brazo acortado y la mancuerna a la altura del pecho.
+- **Mejora pendiente / a revisar:** una vista de frente o desde arriba para el vuelo; o dibujar las 3 partes en vistas distintas.
+
+### Dead Hang (`dead-hang.svg`) — 2026-12-21
+
+- **Frames usados:** 6 — de pie estirándose a la barra, agarre, 3 fotogramas de sostén (HOLD / 20 s / 40 s) y bajada.
+- **Dificultad:** isométrico: igual que en Plate Front Hold, el contador en texto indica que se sostiene. De frente para que se vean los dos brazos y el rack.
+- **Mejora pendiente / a revisar:** diferenciar el hang pasivo del activo (hombros hacia abajo) con un fotograma.
+
+### Dumbbell Zottman Curl (`dumbbell-zottman-curl.svg`) — 2026-12-21
+
+- **Frames usados:** 6 — abajo, media subida, arriba, giro, media bajada y abajo.
+- **Dificultad:** la rotación de la muñeca (supino → prono) no se ve con un stick figure de perfil; se indica girando la mancuerna 90° (horizontal en la subida, vertical en la bajada) y con carteles PALMAS ARRIBA / GIRO / PALMAS ABAJO.
+- **Mejora pendiente / a revisar:** dibujar la mano (palma/dorso) o una vista de frente.
+
+### Barbell Split Jerk (`barbell-split-jerk.svg`) — 2026-12-21
+
+- **Frames usados:** 6 — front rack, dip, drive (barra frente a la cara), recepción en tijera, recuperación y bloqueo con los pies juntos.
+- **Dificultad:** con la barra arriba de la cabeza el disco (vista de punta) se superpone con la cabeza; se corrió la barra un poco hacia atrás (sobre la nuca, que es lo correcto) y se achicó el disco. La pierna de atrás y la de adelante tienen el mismo color.
+- **Mejora pendiente / a revisar:** colorear distinto la pierna de adelante y la de atrás, y sumar un fotograma del paso de recuperación en dos tiempos (primero el pie de adelante).
