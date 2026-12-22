@@ -33,6 +33,62 @@ Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 ### TEMPLATE
 
+Clase GOAT 22/12/2026
+
+Calentamiento
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en ejercicios.csv ni en ejercicios_nuevos.csv; [DUDA] = a confirmar)
+ - [NUEVO] Standing Ankle Circles   (parado, calentamiento de tobillo, de punta de pie giro el tobillo hacia adentro y hacia afuera)
+ - [NUEVO] Standing Knee Bends   (parado, bajo y subo calentando rodillas)
+ - [NUEVO] Standing Hip Circles   (giro de tronco haciendo circulos con la cadera para un lado y para otro)
+ - [NUEVO] Standing Torso Twist with Arm Swing   (ahora llevo los brazos hacia un lado un poco hacia arriba y giro el tronco y levanto un poco el pie contrario)
+ - [NUEVO] Elbow Circles   (calentamiento de codos girando el antebrazo para un lado y para otro)
+ - [NUEVO] Wrist Circles   (giro de muñecas, me tomo entrelazadas las 2 manos y giro la muñeca)
+ - [NUEVO] Wrist Circles with Neck Tilts   (le agrego al giro de muñeca acompañando con la cabeza a un lado, al otro, hacia adelante y hacia atras)
+
+
+Movilidad - 6 minutos, mayor cantidad de vueltas
+ - Band Pass-Through   (con una banda, pasar de adelante hacia atra y retornar, aambas manos juntas (no una y otra), 20 repeticiones)
+ - Cat-Cow   (10 gato bueno gato mal)
+ - Scapular Wall Slides   (10 de espalda en la pared, con brazo a la altura de los hombros, llevo arria y abajo las manos sin separar la espalda y los codos de la pared, y sin bajar los codos)
+ - Yoga Push-Up   (10 yoga push up)
+
+Activacion
+ - Bodyweight Handstand Push-Up   (6 minutos de prueba de Bodyweight Handstand Push-Up, con disco en el suelo y hago algunas repeticiones)
+
+Fuerza 5 rondas de 2 minutos cada una de 6 repeticiones
+ - Barbell Strict Press   (estricto, sin fuerza de piernas, 6 repeticiones, 25kg)
+ - Barbell Strict Press   (mismo ejercicio, 6 repeticinoes 30 kg)
+ - Barbell Strict Press   (mismo ejercicio, 6 repeticinoes 35 kg)
+ - Barbell Strict Press   (mismo ejercicio, 6 repeticinoes 30 kg)
+ - Barbell Strict Press   (mismo ejercicio, 6 repeticinoes 30 kg)
+
+WOD, 16 minutos, por minuto, 3 ejercicios, uno en cada minuto y el 4to es descanso, 
+ - Rope Climb   (subida a la cuerda, 1 o 2)
+ - [NUEVO] American Dumbbell Swing   (con una dumbbell de 20 kg, parado, piernas un poco abiertas, llevo la dumbel desde entre las piernas hacia arriba de la cabeza con fuerza de cadera principalmente)
+ - Bodyweight Handstand Push-Up + [NUEVO] Inchworm Push-Up   (1 Bodyweight Handstand Push-Up + parado de pie con las piernas un poco abiertas, llevo las manos a tocar el suelo cerca de mis pies camino con las manos hasta quedar en plancha alta, hago una lagartija, subo y vuelvo a caminar con las manos hacia atras hasta cerca de los pies y me incorporo)
+ - Descanso   (1 minuto de descanso)
+
+
+Estiramiento
+ - Supine Spinal Twist   (acostado boca arriba, llevo una pierna lo mas estirada posible hacia el lado opuersto etirando la cadera y espalda, sin separar espalda del suelo)
+ - Seated Forward Fold   (sentado con piernas estiradas, intento tocar con las manos la punta de los pies)
+ - [NUEVO] Seated Single-Leg Forward Fold   (sentado estiro una pierna y la otra la doblo y el pie lo pongo a la altrua en la rodilla de la otra, y intento tocar la puenta de los pies)
+ - [NUEVO] Butterfly Stretch   (sentado, junto los 2 pies y llevo las rodilla a tocar el suelo, y me tiro hacia adelante)
+ - Seated Quad Stretch   (llevo una pierna hacia atra y me acuesto sobre ella estirando el cuadrice)
+ - Pigeon Pose   (doblo una pierna por delante pegada al suelo, la otra la estiro hacia atras y me recuesto hacia adelante, estirando el gluteo)
+ - [NUEVO] Seated Spinal Twist   (ahora sentado, paso una pierna por encima de la otra y abrazo la pierna y giro hacia el lado contrario tambien estirando el gluteo)
+ - Cobra Pose   (acostado boca arriba levanto el torso estiro el abdomen)
+ - Child's Pose   (luego de estirar el abdomen me recuesto hacia atras, tirando la cola hacia atras y los brazos quedan estirados hacia adelante)
+ - [NUEVO] Child's Pose with Side Reach   (ahora en la misma posicion estiro hacia un lado y hacia el otro, llevanto los brazos hacia los costados)
+ - [NUEVO] Thread the Needle   (en la misma posicion, paso un brazo por debajo del cuerpo y estiro el hombro)
+ - [NUEVO] Prone Shoulder Stretch   (en al misma posicione, con un brazo al costado llevo el hombro a tocar el suelo)
+ - [NUEVO] Wrist Flexor Stretch   (de pie estiro el brazo y la palma de la mano apuntado hacia adelante, con el otro bazo la tomo y sincho hacia mi, etirando el antebrazo)
+ - [NUEVO] Cross-Body Shoulder Stretch   (estiro el hombro llevando el brazo cruzado por delante del curpo y el otro lo preciona hacia mi)
+ - Doorway Chest Stretch   (en pared o rack, dejo el brazo a 90 y antebrazo apoyado y giro el tronco estirando el hombro)
+ - Standing Quad Stretch   (me tomo un pie por detras con las manos estirando el muslo / cuadrice)
+ - [NUEVO] Standing Calf Stretch   (parado apoyado en la pared, llevo un pie hacia atras y y apoyo el talon en el suelo, estiro el gemelo)
+
+
 Clase GOAT 21/12/2026
 
 Calentamiento

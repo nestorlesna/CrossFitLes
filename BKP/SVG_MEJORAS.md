@@ -327,3 +327,10 @@ Generados con un script (fórmula §5a de `CREO_CLASE.md`, IK de 2 huesos para p
 - **Frames usados:** 6 — front rack, dip, drive (barra frente a la cara), recepción en tijera, recuperación y bloqueo con los pies juntos.
 - **Dificultad:** con la barra arriba de la cabeza el disco (vista de punta) se superpone con la cabeza; se corrió la barra un poco hacia atrás (sobre la nuca, que es lo correcto) y se achicó el disco. La pierna de atrás y la de adelante tienen el mismo color.
 - **Mejora pendiente / a revisar:** colorear distinto la pierna de adelante y la de atrás, y sumar un fotograma del paso de recuperación en dos tiempos (primero el pie de adelante).
+
+### Calentamiento y estiramiento de la clase 22/12/2026 (18 SVG) — 2026-12-22
+
+- **Ejercicios:** standing-ankle-circles, standing-knee-bends, standing-hip-circles, standing-torso-twist-with-arm-swing, elbow-circles, wrist-circles, wrist-circles-with-neck-tilts, american-dumbbell-swing, inchworm-push-up, seated-single-leg-forward-fold, butterfly-stretch, seated-spinal-twist, childs-pose-with-side-reach, thread-the-needle, prone-shoulder-stretch, wrist-flexor-stretch, cross-body-shoulder-stretch, standing-calf-stretch.
+- **Frames usados:** 6 cada uno, generados con un script (poses de stick figure).
+- **Dificultad:** los círculos articulares se sugieren con una elipse punteada y un cartel de sentido; el estiramiento lateral en postura del niño se dibujó visto desde arriba.
+- **Mejora pendiente / a revisar:** prone-shoulder-stretch y seated-spinal-twist son los que menos se entienden en 2D; wrist-circles casi no muestra movimiento.
