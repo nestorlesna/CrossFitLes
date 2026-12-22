@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { GitMerge, Search, ArrowRight, AlertTriangle, Loader2 } from 'lucide-react';
 import { toast } from 'sonner';
 import { Modal } from '../ui/Modal';
+import { OperationLog, type LogEntry } from './OperationLog';
 import { getAll, getUsageCounts, getSharedUsage, migrateExercise } from '../../db/repositories/exerciseRepo';
 import { Exercise } from '../../models/Exercise';
 
@@ -19,6 +20,7 @@ export function ExerciseMigrationSection() {
   const [shared, setShared] = useState<{ sharedSections: number; sharedSessions: number } | null>(null);
   const [confirmOpen, setConfirmOpen] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [log, setLog] = useState<LogEntry | null>(null);
 
   useEffect(() => {
     getAll().then(setExercises);
@@ -63,11 +65,12 @@ export function ExerciseMigrationSection() {
   async function handleMigrate() {
     if (!source || !target) return;
     setBusy(true);
+    setLog(null);
     try {
       const result = await migrateExercise(source.id, target.id);
-      toast.success(
-        `"${source.name}" fusionado en "${target.name}" (${result.sectionExerciseCount} clases, ${result.sessionResultCount} sesiones, ${result.personalRecordCount} récords reasignados)`
-      );
+      const message = `"${source.name}" fusionado en "${target.name}" (${result.sectionExerciseCount} clases, ${result.sessionResultCount} sesiones, ${result.personalRecordCount} récords reasignados)`;
+      toast.success(message);
+      setLog({ title: 'Fusión completada', lines: [message] });
       setExercises((prev) => prev.filter((e) => e.id !== source.id));
       setSource(null);
       setTarget(null);
@@ -75,7 +78,10 @@ export function ExerciseMigrationSection() {
       setShared(null);
       setConfirmOpen(false);
     } catch (error) {
-      toast.error(`Error al migrar: ${error instanceof Error ? error.message : 'Desconocido'}`);
+      const message = error instanceof Error ? error.message : 'Desconocido';
+      toast.error(`Error al migrar: ${message}`);
+      setLog({ title: 'Error al migrar', lines: [message], error: true });
+      setConfirmOpen(false);
     } finally {
       setBusy(false);
     }
@@ -173,6 +179,8 @@ export function ExerciseMigrationSection() {
             Fusionar ejercicios
           </button>
         </div>
+
+        <OperationLog entry={log} />
       </section>
 
       {/* Modal: selector de ejercicio */}

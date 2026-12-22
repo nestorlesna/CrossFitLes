@@ -33,8 +33,99 @@ Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
 
 ### TEMPLATE
 
+Clase GOAT 22/12/2026
+
+Calentamiento
+(normalizada para CREO_CLASE.md; [NUEVO] = no está en ejercicios.csv ni en ejercicios_nuevos.csv; [DUDA] = a confirmar)
+ - [NUEVO] Standing Ankle Circles   (parado, calentamiento de tobillo, de punta de pie giro el tobillo hacia adentro y hacia afuera)
+ - [NUEVO] Standing Knee Bends   (parado, bajo y subo calentando rodillas)
+ - [NUEVO] Standing Hip Circles   (giro de tronco haciendo circulos con la cadera para un lado y para otro)
+ - [NUEVO] Standing Torso Twist with Arm Swing   (ahora llevo los brazos hacia un lado un poco hacia arriba y giro el tronco y levanto un poco el pie contrario)
+ - [NUEVO] Elbow Circles   (calentamiento de codos girando el antebrazo para un lado y para otro)
+ - [NUEVO] Wrist Circles   (giro de muñecas, me tomo entrelazadas las 2 manos y giro la muñeca)
+ - [NUEVO] Wrist Circles with Neck Tilts   (le agrego al giro de muñeca acompañando con la cabeza a un lado, al otro, hacia adelante y hacia atras)
+
+
+Movilidad - 6 minutos, mayor cantidad de vueltas
+ - Band Pass-Through   (con una banda, pasar de adelante hacia atra y retornar, aambas manos juntas (no una y otra), 20 repeticiones)
+ - Cat-Cow   (10 gato bueno gato mal)
+ - Scapular Wall Slides   (10 de espalda en la pared, con brazo a la altura de los hombros, llevo arria y abajo las manos sin separar la espalda y los codos de la pared, y sin bajar los codos)
+ - Yoga Push-Up   (10 yoga push up)
+
+Activacion
+ - Bodyweight Handstand Push-Up   (6 minutos de prueba de Bodyweight Handstand Push-Up, con disco en el suelo y hago algunas repeticiones)
+
+Fuerza 5 rondas de 2 minutos cada una de 6 repeticiones
+ - Barbell Strict Press   (estricto, sin fuerza de piernas, 6 repeticiones, 25kg)
+ - Barbell Strict Press   (mismo ejercicio, 6 repeticinoes 30 kg)
+ - Barbell Strict Press   (mismo ejercicio, 6 repeticinoes 35 kg)
+ - Barbell Strict Press   (mismo ejercicio, 6 repeticinoes 30 kg)
+ - Barbell Strict Press   (mismo ejercicio, 6 repeticinoes 30 kg)
+
+WOD, 16 minutos, por minuto, 3 ejercicios, uno en cada minuto y el 4to es descanso, 
+ - Rope Climb   (subida a la cuerda, 1 o 2)
+ - [NUEVO] American Dumbbell Swing   (con una dumbbell de 20 kg, parado, piernas un poco abiertas, llevo la dumbel desde entre las piernas hacia arriba de la cabeza con fuerza de cadera principalmente)
+ - Bodyweight Handstand Push-Up + [NUEVO] Inchworm Push-Up   (1 Bodyweight Handstand Push-Up + parado de pie con las piernas un poco abiertas, llevo las manos a tocar el suelo cerca de mis pies camino con las manos hasta quedar en plancha alta, hago una lagartija, subo y vuelvo a caminar con las manos hacia atras hasta cerca de los pies y me incorporo)
+ - Descanso   (1 minuto de descanso)
+
+
+Estiramiento
+ - Supine Spinal Twist   (acostado boca arriba, llevo una pierna lo mas estirada posible hacia el lado opuersto etirando la cadera y espalda, sin separar espalda del suelo)
+ - Seated Forward Fold   (sentado con piernas estiradas, intento tocar con las manos la punta de los pies)
+ - [NUEVO] Seated Single-Leg Forward Fold   (sentado estiro una pierna y la otra la doblo y el pie lo pongo a la altrua en la rodilla de la otra, y intento tocar la puenta de los pies)
+ - [NUEVO] Butterfly Stretch   (sentado, junto los 2 pies y llevo las rodilla a tocar el suelo, y me tiro hacia adelante)
+ - Seated Quad Stretch   (llevo una pierna hacia atra y me acuesto sobre ella estirando el cuadrice)
+ - Pigeon Pose   (doblo una pierna por delante pegada al suelo, la otra la estiro hacia atras y me recuesto hacia adelante, estirando el gluteo)
+ - [NUEVO] Seated Spinal Twist   (ahora sentado, paso una pierna por encima de la otra y abrazo la pierna y giro hacia el lado contrario tambien estirando el gluteo)
+ - Cobra Pose   (acostado boca arriba levanto el torso estiro el abdomen)
+ - Child's Pose   (luego de estirar el abdomen me recuesto hacia atras, tirando la cola hacia atras y los brazos quedan estirados hacia adelante)
+ - [NUEVO] Child's Pose with Side Reach   (ahora en la misma posicion estiro hacia un lado y hacia el otro, llevanto los brazos hacia los costados)
+ - [NUEVO] Thread the Needle   (en la misma posicion, paso un brazo por debajo del cuerpo y estiro el hombro)
+ - [NUEVO] Prone Shoulder Stretch   (en al misma posicione, con un brazo al costado llevo el hombro a tocar el suelo)
+ - [NUEVO] Wrist Flexor Stretch   (de pie estiro el brazo y la palma de la mano apuntado hacia adelante, con el otro bazo la tomo y sincho hacia mi, etirando el antebrazo)
+ - [NUEVO] Cross-Body Shoulder Stretch   (estiro el hombro llevando el brazo cruzado por delante del curpo y el otro lo preciona hacia mi)
+ - Doorway Chest Stretch   (en pared o rack, dejo el brazo a 90 y antebrazo apoyado y giro el tronco estirando el hombro)
+ - Standing Quad Stretch   (me tomo un pie por detras con las manos estirando el muslo / cuadrice)
+ - [NUEVO] Standing Calf Stretch   (parado apoyado en la pared, llevo un pie hacia atras y y apoyo el talon en el suelo, estiro el gemelo)
+
+
+Clase GOAT 21/12/2026
+
+Calentamiento
+
+- 6 minutos de calentamiento
+
+Movilidad - 2 rondas, todo 30 segundos
+ - 30 seg Yoga Push-Up
+ - 30 seg Band Alternating Pass Through   (banda estirada entre las manos frente al cuerpo: pasa a la espalda primero una mano y después la otra, y vuelve al frente igual, sin hacer círculo; la última mano que pasó atrás es la primera que vuelve)
+ - 30 seg Bent-Over Dumbbell Shoulder Complex 10 kg   [NUEVO] 2 mancuernas de 10 kg, parado con el torso un poco inclinado hacia adelante, 1 rep de cada movimiento en cadena: 1) abrir los dos brazos hacia los costados (vuelo posterior), 2) llevar las mancuernas por encima de la cabeza, 3) con los codos pegados al cuerpo llevar las mancuernas hacia atrás (kickback de tríceps)
+ - 30 seg Plank Shoulder Taps   (en plancha alta, tocar un hombro y luego el otro)
+
+Activacion - 6 rondas, 40 segundos de ejercicio y 20 de descanso
+ - 40 seg Dead Hang   [NUEVO] colgado de la barra del rack con los brazos estirados, quieto
+ - 20 seg de descanso
+ - 40 seg Dumbbell Zottman Curl 10 kg   [NUEVO] 2 mancuernas de 10 kg, parado: curl de bíceps con palmas hacia arriba, arriba girar las muñecas para que las palmas queden hacia abajo y bajar controlado
+ - 20 seg de descanso
+
+Fuerza - 6 series cada 2 minutos (E2MOM); barra en el rack, tomarla en front rack sobre los hombros, con impulso de piernas llevarla arriba de la cabeza y meterse abajo en tijera
+ - 3 Barbell Split Jerk 30 kg   [NUEVO] desde front rack: dip de piernas, empuje explosivo y recepción con los brazos bloqueados arriba de la cabeza y las piernas en tijera (una adelante y otra atrás), luego juntar los pies
+ - 3 Barbell Split Jerk 30 kg
+ - 2 Barbell Split Jerk 30 kg
+ - 2 Barbell Split Jerk 30 kg
+ - 1 Barbell Split Jerk 35 kg
+ - 1 Barbell Split Jerk 35 kg
+
+WOD - a completar en 12 minutos (For Time, cap 12 min)
+ - 40 Dumbbell Deadlift 12.5 kg   (2 mancuernas de 12.5 kg)
+ - 30 Hanging Toes to Bar   (escalable a rodillas al pecho)
+ - 20 Dumbbell Deadlift 15 kg   (2 mancuernas de 15 kg)
+ - 20 Ring Row   (colgado de las anillas, pies adelante apoyados en el suelo, cuerpo a ≈45°; tirar con brazos y hombros hasta llevar el pecho a las anillas sin despegar los pies; variante con barra baja en el rack = Barbell Inverted Row)
+ - 10 Dumbbell Deadlift 20 kg   (2 mancuernas de 20 kg)
+ - 10 Wall Walk   (desde boca abajo, caminar con los pies hacia atrás subiendo por la pared)
+
+Estiramiento, 5 min aprox de estiramientos y vuelta a la calma
+
 Clase GOAT 18/12/2026
-(normalizada para CREO_CLASE.md; [NUEVO] = no está en la base; [DUDA] = a confirmar)
 
 Calentamiento
 

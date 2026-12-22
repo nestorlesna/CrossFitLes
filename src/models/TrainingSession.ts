@@ -10,6 +10,8 @@ export interface SessionExerciseResult {
   /** Sección concreta de la plantilla; distingue dos secciones del mismo tipo */
   class_section_id?: string;
   section_type_id?: string;
+  /** Nombre del tipo de sección (sólo lo completa `getById`) */
+  section_type_name?: string;
   sort_order: number;
   actual_repetitions?: number;
   actual_weight_value?: number;

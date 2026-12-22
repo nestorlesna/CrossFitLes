@@ -5,34 +5,42 @@ import { useState } from 'react';
 import { TimerReset, Loader2, RefreshCw } from 'lucide-react';
 import { toast } from 'sonner';
 import { Modal } from '../ui/Modal';
+import { OperationLog, type LogEntry } from './OperationLog';
 import {
   estimateTimersForAllClasses,
-  TimerEstimationResult,
 } from '../../services/timerEstimationService';
 
 export function TimerEstimationSection() {
   const [busy, setBusy] = useState(false);
   const [confirmOverwrite, setConfirmOverwrite] = useState(false);
-  const [result, setResult] = useState<TimerEstimationResult | null>(null);
+  const [log, setLog] = useState<LogEntry | null>(null);
 
   const run = async (overwrite: boolean) => {
     setConfirmOverwrite(false);
     setBusy(true);
-    setResult(null);
+    setLog(null);
     try {
       const data = await estimateTimersForAllClasses(overwrite);
-      setResult(data);
       if (data.classes === 0) {
-        toast.info('Todas las clases ya tenían sus tiempos cargados');
+        const message = 'Todas las clases ya tenían sus tiempos cargados';
+        toast.info(message);
+        setLog({ title: 'Sin cambios', lines: [message] });
       } else {
         toast.success(
           `${data.classes} clases actualizadas · ${data.sections} secciones · ${data.exercises} ejercicios`
         );
+        setLog({
+          title: 'Tiempos actualizados',
+          lines: [
+            `${data.sections} secciones y ${data.exercises} ejercicios actualizados en:`,
+            ...data.classNames.map((name) => `· ${name}`),
+          ],
+        });
       }
     } catch (error) {
-      toast.error(
-        `Error al estimar tiempos: ${error instanceof Error ? error.message : 'Error desconocido'}`
-      );
+      const message = error instanceof Error ? error.message : 'Error desconocido';
+      toast.error(`Error al estimar tiempos: ${message}`);
+      setLog({ title: 'Error al estimar tiempos', lines: [message], error: true });
     } finally {
       setBusy(false);
     }
@@ -85,20 +93,7 @@ export function TimerEstimationSection() {
           </button>
         </div>
 
-        {result && result.classes > 0 && (
-          <div className="bg-gray-950 border border-gray-800 rounded-xl p-3 mt-3">
-            <p className="text-xs text-gray-400">
-              {result.sections} secciones y {result.exercises} ejercicios actualizados en:
-            </p>
-            <ul className="mt-1 space-y-0.5">
-              {result.classNames.map((name) => (
-                <li key={name} className="text-[11px] text-gray-500 truncate">
-                  · {name}
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
+        <OperationLog entry={log} />
       </section>
 
       <Modal

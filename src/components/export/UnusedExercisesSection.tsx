@@ -5,6 +5,7 @@ import { useState } from 'react';
 import { Trash2, Search, AlertTriangle, Loader2, CheckCircle2 } from 'lucide-react';
 import { toast } from 'sonner';
 import { Modal } from '../ui/Modal';
+import { OperationLog, type LogEntry } from './OperationLog';
 import { getUnusedExercises, deleteUnusedExercises, UnusedExerciseRow } from '../../db/repositories/exerciseRepo';
 
 export function UnusedExercisesSection() {
@@ -13,17 +14,21 @@ export function UnusedExercisesSection() {
   const [selected, setSelected] = useState<Set<string>>(new Set());
   const [scanning, setScanning] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [log, setLog] = useState<LogEntry | null>(null);
   const [confirmOpen, setConfirmOpen] = useState(false);
 
   async function handleScan() {
     setScanning(true);
+    setLog(null);
     try {
       const rows = await getUnusedExercises(ignoreInactiveClasses);
       setUnused(rows);
       setSelected(new Set(rows.map((r) => r.id)));
       if (rows.length === 0) toast.success('No hay ejercicios sin uso: el catálogo ya está limpio');
     } catch (error) {
-      toast.error(`Error al analizar: ${error instanceof Error ? error.message : 'Desconocido'}`);
+      const message = error instanceof Error ? error.message : 'Desconocido';
+      toast.error(`Error al analizar: ${message}`);
+      setLog({ title: 'Error al analizar', lines: [message], error: true });
     } finally {
       setScanning(false);
     }
@@ -45,15 +50,23 @@ export function UnusedExercisesSection() {
 
   async function handleDelete() {
     setBusy(true);
+    setLog(null);
     try {
       const deleted = await deleteUnusedExercises([...selected], ignoreInactiveClasses);
-      toast.success(`${deleted} ejercicio${deleted === 1 ? '' : 's'} eliminado${deleted === 1 ? '' : 's'}`);
+      const message = `${deleted} ejercicio${deleted === 1 ? '' : 's'} eliminado${deleted === 1 ? '' : 's'}`;
+      toast.success(message);
+      // Se listan sólo si se borraron todos los seleccionados: el repo puede saltear alguno
+      const names = (unused ?? []).filter((u) => selected.has(u.id)).map((u) => `· ${u.name}`);
+      setLog({ title: 'Limpieza completada', lines: [message, ...(deleted === names.length ? names : [])] });
       const remaining = (unused ?? []).filter((u) => !selected.has(u.id));
       setUnused(remaining);
       setSelected(new Set(remaining.map((r) => r.id)));
       setConfirmOpen(false);
     } catch (error) {
-      toast.error(`Error al eliminar: ${error instanceof Error ? error.message : 'Desconocido'}`);
+      const message = error instanceof Error ? error.message : 'Desconocido';
+      toast.error(`Error al eliminar: ${message}`);
+      setLog({ title: 'Error al eliminar', lines: [message], error: true });
+      setConfirmOpen(false);
     } finally {
       setBusy(false);
     }
@@ -162,6 +175,8 @@ export function UnusedExercisesSection() {
             </>
           )}
         </div>
+
+        <OperationLog entry={log} />
       </section>
 
       <Modal

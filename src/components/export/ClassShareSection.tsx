@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { toast } from 'sonner';
 import { Modal } from '../ui/Modal';
+import { OperationLog, type LogEntry } from './OperationLog';
 import * as classTemplateRepo from '../../db/repositories/classTemplateRepo';
 import * as exerciseRepo from '../../db/repositories/exerciseRepo';
 import { getDatabase } from '../../db/database';
@@ -57,6 +58,7 @@ export function ClassShareSection() {
   // Estado de operaciones
   const [exporting, setExporting] = useState(false);
   const [importing, setImporting] = useState(false);
+  const [log, setLog] = useState<LogEntry | null>(null);
 
   // Import unificado
   const [confirmImportOpen, setConfirmImportOpen] = useState(false);
@@ -99,13 +101,18 @@ export function ClassShareSection() {
   const handleExportClasses = async () => {
     if (selectedClassIds.size === 0) return;
     setExporting(true);
+    setLog(null);
     try {
       await exportClasses(Array.from(selectedClassIds));
       const n = selectedClassIds.size;
-      toast.success(`${n} clase${n > 1 ? 's' : ''} exportada${n > 1 ? 's' : ''} correctamente`);
+      const message = `${n} clase${n > 1 ? 's' : ''} exportada${n > 1 ? 's' : ''} correctamente`;
+      toast.success(message);
+      setLog({ title: 'Exportación', lines: [message] });
       setClassModalOpen(false);
     } catch (error) {
-      toast.error(`Error al exportar: ${error instanceof Error ? error.message : 'Error desconocido'}`);
+      const message = error instanceof Error ? error.message : 'Error desconocido';
+      toast.error(`Error al exportar: ${message}`);
+      setLog({ title: 'Error al exportar', lines: [message], error: true });
     } finally {
       setExporting(false);
     }
@@ -160,13 +167,18 @@ export function ClassShareSection() {
   const handleExportExercises = async () => {
     if (selectedExerciseIds.size === 0) return;
     setExporting(true);
+    setLog(null);
     try {
       await exportExercises(Array.from(selectedExerciseIds));
       const n = selectedExerciseIds.size;
-      toast.success(`${n} ejercicio${n > 1 ? 's' : ''} exportado${n > 1 ? 's' : ''} correctamente`);
+      const message = `${n} ejercicio${n > 1 ? 's' : ''} exportado${n > 1 ? 's' : ''} correctamente`;
+      toast.success(message);
+      setLog({ title: 'Exportación', lines: [message] });
       setExerciseModalOpen(false);
     } catch (error) {
-      toast.error(`Error al exportar: ${error instanceof Error ? error.message : 'Error desconocido'}`);
+      const message = error instanceof Error ? error.message : 'Error desconocido';
+      toast.error(`Error al exportar: ${message}`);
+      setLog({ title: 'Error al exportar', lines: [message], error: true });
     } finally {
       setExporting(false);
     }
@@ -211,6 +223,7 @@ export function ClassShareSection() {
     if (!pendingBlob) return;
     setConfirmImportOpen(false);
     setImporting(true);
+    setLog(null);
     try {
       const imported: ImportFromZipResult = await importFromZip(pendingBlob);
 
@@ -224,6 +237,7 @@ export function ClassShareSection() {
         if (exercisesReused > 0)
           parts.push(`${exercisesReused} ejercicio${exercisesReused !== 1 ? 's' : ''} reutilizado${exercisesReused !== 1 ? 's' : ''}`);
         toast.success(`Importación exitosa: ${parts.join(', ')}`);
+        setLog({ title: 'Importación exitosa', lines: [`Archivo: ${pendingFileName}`, ...parts], reload: true });
       } else {
         const { exercisesCreated, exercisesReused } = imported.result;
         const parts: string[] = [];
@@ -232,11 +246,16 @@ export function ClassShareSection() {
         if (exercisesReused > 0)
           parts.push(`${exercisesReused} ya existía${exercisesReused !== 1 ? 'n' : ''}`);
         toast.success(`Importación exitosa: ${parts.join(', ') || 'sin cambios'}`);
+        setLog({
+          title: 'Importación exitosa',
+          lines: [`Archivo: ${pendingFileName}`, ...(parts.length ? parts : ['sin cambios'])],
+          reload: true,
+        });
       }
-
-      setTimeout(() => window.location.reload(), 1500);
     } catch (error) {
-      toast.error(`Error al importar: ${error instanceof Error ? error.message : 'Error desconocido'}`);
+      const message = error instanceof Error ? error.message : 'Error desconocido';
+      toast.error(`Error al importar: ${message}`);
+      setLog({ title: 'Error al importar', lines: [`Archivo: ${pendingFileName}`, message], error: true });
     } finally {
       setImporting(false);
       setPendingBlob(null);
@@ -331,6 +350,8 @@ export function ClassShareSection() {
             </div>
           </button>
         </div>
+
+        <OperationLog entry={log} />
 
         <input
           ref={fileInputRef}

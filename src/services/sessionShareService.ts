@@ -18,6 +18,8 @@ const COLOR_PRIMARY = '#f97316';
 const COLOR_AMBER = '#f59e0b';
 const MAX_RECORDS = 3;
 const HASHTAG = '#FitLesUY';
+// Sólo los ejercicios de estos tipos de sección cuentan para la imagen y el texto
+const SHARED_SECTION_TYPES = ['wod', 'fuerza'];
 
 const FEELINGS: Record<string, { emoji: string; label: string }> = {
   terrible: { emoji: '😫', label: 'Terrible' },
@@ -63,10 +65,18 @@ function formatDuration(minutes?: number): string {
   return m > 0 ? `${h} h ${m} min` : `${h} h`;
 }
 
+/** Resultados de WOD y Fuerza. Una sesión sin ningún tipo de sección (libre) se toma entera. */
+function getSharedResults(session: SessionWithRelations): SessionExerciseResult[] {
+  if (!session.results.some(r => r.section_type_name)) return session.results;
+  return session.results.filter(r =>
+    SHARED_SECTION_TYPES.includes(r.section_type_name?.trim().toLowerCase() ?? '')
+  );
+}
+
 function getRecords(session: SessionWithRelations): SessionExerciseResult[] {
   // Un mismo ejercicio puede tener varias series con PR: se queda con la primera
   const seen = new Set<string>();
-  return session.results.filter(r => {
+  return getSharedResults(session).filter(r => {
     if (r.is_personal_record !== 1 || seen.has(r.exercise_id)) return false;
     seen.add(r.exercise_id);
     return true;
@@ -266,7 +276,7 @@ async function drawCard(session: SessionWithRelations): Promise<Blob> {
       ctx.fillText(`y ${records.length - MAX_RECORDS} más`, PAD, y);
     }
   } else {
-    const done = session.results.filter(r => r.is_completed === 1).length;
+    const done = getSharedResults(session).filter(r => r.is_completed === 1).length;
     if (done > 0) {
       ctx.fillStyle = '#d1d5db';
       ctx.font = `800 40px ${FONT}`;

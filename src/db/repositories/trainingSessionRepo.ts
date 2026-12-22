@@ -82,11 +82,13 @@ export async function getById(id: string): Promise<SessionWithRelations | null> 
            e.image_url as exercise_image_url,
            e.video_path as exercise_video_url,
            wu.abbreviation as weight_unit_abbreviation, 
-           du.abbreviation as distance_unit_abbreviation
+           du.abbreviation as distance_unit_abbreviation,
+           st.name as section_type_name
     FROM session_exercise_result ser
     JOIN exercise e ON ser.exercise_id = e.id
     LEFT JOIN measurement_unit wu ON ser.actual_weight_unit_id = wu.id
     LEFT JOIN measurement_unit du ON ser.actual_distance_unit_id = du.id
+    LEFT JOIN section_type st ON ser.section_type_id = st.id
     WHERE ser.training_session_id = ?
     ORDER BY ser.sort_order ASC
   `;

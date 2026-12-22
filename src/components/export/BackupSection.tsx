@@ -5,6 +5,7 @@ import { useState, useRef } from 'react';
 import { Download, Upload, Loader2, AlertTriangle, FileArchive } from 'lucide-react';
 import { toast } from 'sonner';
 import { Modal } from '../ui/Modal';
+import { OperationLog, type LogEntry } from './OperationLog';
 import { exportData, importDataFromZip } from '../../services/backupService';
 
 export function BackupSection() {
@@ -13,18 +14,21 @@ export function BackupSection() {
   const [confirmImport, setConfirmImport] = useState(false);
   const [pendingBlob, setPendingBlob] = useState<Blob | null>(null);
   const [pendingFileName, setPendingFileName] = useState('');
+  const [log, setLog] = useState<LogEntry | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   // Exportar datos a ZIP
   const handleExport = async () => {
     setExporting(true);
+    setLog(null);
     try {
       await exportData();
       toast.success('Copia de seguridad generada correctamente');
+      setLog({ title: 'Backup generado', lines: ['Copia de seguridad generada correctamente'] });
     } catch (error) {
-      toast.error(
-        `Error al exportar: ${error instanceof Error ? error.message : 'Error desconocido'}`
-      );
+      const message = error instanceof Error ? error.message : 'Error desconocido';
+      toast.error(`Error al exportar: ${message}`);
+      setLog({ title: 'Error al exportar', lines: [message], error: true });
     } finally {
       setExporting(false);
     }
@@ -59,17 +63,23 @@ export function BackupSection() {
     if (!pendingBlob) return;
     setConfirmImport(false);
     setImporting(true);
+    setLog(null);
 
     try {
       const result = await importDataFromZip(pendingBlob);
       toast.success(`Restauración exitosa: ${result.totalRecords} registros e imágenes importadas`);
-      
-      // Forzar recarga ligera para que los cambios en la BD se reflejen
-      setTimeout(() => window.location.reload(), 1500);
+      setLog({
+        title: 'Restauración exitosa',
+        lines: [
+          `Archivo: ${pendingFileName}`,
+          `${result.totalRecords} registros e imágenes importadas`,
+        ],
+        reload: true,
+      });
     } catch (error) {
-      toast.error(
-        `Error al importar: ${error instanceof Error ? error.message : 'Error desconocido'}`
-      );
+      const message = error instanceof Error ? error.message : 'Error desconocido';
+      toast.error(`Error al importar: ${message}`);
+      setLog({ title: 'Error al importar', lines: [`Archivo: ${pendingFileName}`, message], error: true });
     } finally {
       setImporting(false);
       setPendingBlob(null);
@@ -129,6 +139,8 @@ export function BackupSection() {
             </div>
           </button>
         </div>
+
+        <OperationLog entry={log} />
 
         {/* Input file oculto */}
         <input
