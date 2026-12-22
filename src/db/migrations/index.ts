@@ -22,6 +22,7 @@ import { v019_rename_benchmarks } from './v019_rename_benchmarks';
 import { v020_fix_classic_classes } from './v020_fix_classic_classes';
 import { v021_fitlesuy_explainer_videos } from './v021_fitlesuy_explainer_videos';
 import { v022_fitlesuy_channel_videos } from './v022_fitlesuy_channel_videos';
+import { v023_fitlesuy_long_videos } from './v023_fitlesuy_long_videos';
 
 export const migrations: Migration[] = [
   v001_initial,
@@ -46,4 +47,5 @@ export const migrations: Migration[] = [
   v020_fix_classic_classes,
   v021_fitlesuy_explainer_videos,
   v022_fitlesuy_channel_videos,
+  v023_fitlesuy_long_videos,
 ];

@@ -267,8 +267,12 @@ el nombre del profesor como alias:
   está cargado** en la BD: usarlo en PASO 4 para decidir si un ejercicio ya existe (buscar por
   `nombre` y por `clave` = kebab-case) y para tomar de ahí los músculos y las `technical_notes`
   vigentes de los reutilizados (§4a-bis). No se modifica: lo regenera el usuario.
-- **`BKP/ejercicios_nuevos.csv`** acumula, clase a clase, los ejercicios que **no** estaban en
-  `ejercicios.csv` y se crearon con la clase. **Mismas columnas y formato** que `ejercicios.csv`
+- **`BKP/ejercicios_nuevos.csv`** es la **cola de videos**: se le pasa al proyecto que genera los
+  videos del canal FitLesUY. Contiene los ejercicios sin ningún video del canal (regenerado el
+  2026-12-22) y acumula, clase a clase, los que **no** estaban en `ejercicios.csv` y se crearon con la
+  clase. Sus columnas `video_corto` / `video_largo` **sólo llevan links del canal** (vacío = falta
+  generarlo). Los que tienen short del canal pero no video largo están aparte, en
+  `BKP/videos_largos_pendientes.csv`. **Mismas columnas y formato** que `ejercicios.csv`
   (mismo encabezado, `;`, BOM, campos con `;` o comillas entre comillas dobles, saltos de línea
   reemplazados por espacio). Reglas:
   - Si el archivo no existe, crearlo con el encabezado de `ejercicios.csv`; si existe, **agregar
@@ -276,7 +280,8 @@ el nombre del profesor como alias:
   - `id` queda vacío (el importador genera el UUID real al importar el ZIP).
   - `categoria` = los `section_types` del ejercicio, `zonas` = primario + secundarios,
     `unidades` con `*` en la default, `svg_local` = `public\img\exercises\<clave>.svg`,
-    `video_corto` / `video_largo` = `video_path` / `video_long_path`.
+    `video_corto` / `video_largo` vacíos (los videos de terceros que lleve el ZIP no van acá).
+    Completar siempre `posicion` y `dosis`.
   - Contadores de uso: `sesiones_realizadas` / `veces_ejecutado` / `records_personales` en `0`,
     `clases_que_lo_usan` en `1`, `apariciones_en_clases` = cantidad de `section_exercise` de la clase.
   - `creado` / `actualizado` = fecha de la clase (`YYYY-MM-DD 00:00:00`).
